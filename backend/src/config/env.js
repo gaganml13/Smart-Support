@@ -39,4 +39,11 @@ module.exports = {
     pollMinutes,
     maxPerPoll: Number(process.env.EMAIL_MAX_PER_POLL) || 50,
   },
+
+  // Python ML service (ml-service/app.py)
+  ml: {
+    url: (process.env.ML_SERVICE_URL || 'http://localhost:8000').replace(/\/+$/, ''),
+    timeoutMs: Number(process.env.ML_TIMEOUT_MS) || 5000, // /classify, /health
+    embedTimeoutMs: Number(process.env.ML_EMBED_TIMEOUT_MS) || 15000, // /embed, /similar
+  },
 };
