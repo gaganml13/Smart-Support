@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-on-surface": "#eff1f3", "on-tertiary-fixed": "#171c25", "primary-fixed": "#e2dfff", "on-primary-fixed": "#0f0069", "primary": "#3525cd", "tertiary": "#434853", "background": "#f7f9fb", "secondary-fixed-dim": "#b7c8e1", "inverse-surface": "#2d3133", "tertiary-fixed": "#dee2ef", "on-tertiary-container": "#d7dbe8", "tertiary-fixed-dim": "#c2c6d3", "on-tertiary": "#ffffff", "secondary": "#505f76", "surface-variant": "#e0e3e5", "on-secondary-fixed-variant": "#38485d", "error": "#ba1a1a", "surface-container-highest": "#e0e3e5", "on-error-container": "#93000a", "on-primary-container": "#dad7ff", "surface-container-low": "#f2f4f6", "surface-container": "#eceef0", "on-primary": "#ffffff", "primary-fixed-dim": "#c3c0ff", "on-surface": "#191c1e", "outline": "#777587", "on-primary-fixed-variant": "#3323cc", "on-secondary": "#ffffff", "outline-variant": "#c7c4d8", "surface": "#f7f9fb", "surface-bright": "#f7f9fb", "tertiary-container": "#5b606b", "secondary-fixed": "#d3e4fe", "on-tertiary-fixed-variant": "#424751", "surface-tint": "#4d44e3", "surface-dim": "#d8dadc", "on-background": "#191c1e", "error-container": "#ffdad6", "primary-container": "#4f46e5", "surface-container-high": "#e6e8ea", "on-secondary-container": "#54647a", "on-error": "#ffffff", "on-surface-variant": "#464555", "inverse-primary": "#c3c0ff", "surface-container-lowest": "#ffffff", "secondary-container": "#d0e1fb", "on-secondary-fixed": "#0b1c30" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-desktop": "1.25rem", "space-xl": "1.5rem", "margin-desktop": "1.5rem", "space-lg": "1rem", "margin": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-md": "0.75rem", "space-sm": "0.5rem" }, "fontFamily": { "label-sm": ["Inter"], "headline-lg": ["Inter"], "label-xs": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Inter"], "headline-sm": ["Inter"], "body-sm": ["Inter"] }, "fontSize": { "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.015em", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-xs": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-xl": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-sm": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 bottom-0 w-60 z-50 flex flex-col bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="SupportIQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC0vKdCkWLWRH-kbmxqDXKg_mXgjfR-kbsRJxJuWENOFzDzEOOdgZO9DpkmKodWV6IuKFFwXu0ryf47Uzyv6b7U_tVhLSkXWbTmO1mmLdpjX4wDcqG6-GstWFscbNWCFW_4i0Gs7LgYKz18_tkVX3sh_o4BRckoVmPCLXrviay3vj-TND6ZuareAfL8kkEPN1ytpuKo_Osej-FsJaHlzV-xbhPZDN1TkJNpao9YYjMKgA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">SupportIQ</span><span class="font-label-xs text-label-xs text-secondary truncate">AI Workspace</span></div></div><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AI</span></div><div class="flex-1 overflow-y-auto px-space-sm py-space-sm"><div class="px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Views &amp; Queues</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="inbox" href="#"><span class="truncate">Inbox</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs">14</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="approval-queue" href="#"><span class="truncate">Approval Queue</span><span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">6</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="escalated" href="#"><span class="truncate">Escalated</span><span class="px-1.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs">3</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="alerts" href="#"><span class="truncate">Alerts</span></a></nav><div class="mt-space-md px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Intelligence</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-medium transition-colors font-label-md text-label-md" data-path="analytics" href="#"><span class="truncate">Analytics</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="reports" href="#"><span class="truncate">Reports</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="settings" href="#"><span class="truncate">Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low/50 flex flex-col gap-space-xs"><div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="font-label-sm text-label-sm text-on-surface">Online, ready</span></div><span class="font-label-xs text-label-xs px-1.5 py-0.5 rounded bg-surface-container text-secondary font-mono">⌘K</span></div><div class="flex items-center justify-between px-space-sm pt-1"><button class="inline-flex items-center gap-1.5 text-secondary hover:text-on-surface transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">help_outline</span>Help</button><button class="inline-flex items-center gap-1.5 text-secondary hover:text-error transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">logout</span>Sign out</button></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 z-40 bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex-1 max-w-lg"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span><input class="w-full h-9 pl-9 pr-12 rounded-lg bg-surface-container-low text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Search tickets, customers, AI drafts..." type="text"/><span class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">⌘K</span></div></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-sm px-3 py-1.5 rounded-full bg-surface-container-low"><div class="w-4 h-4 rounded-full border-2 border-secondary-container border-t-primary animate-spin"></div><div class="flex items-baseline gap-1 font-label-sm text-label-sm text-on-surface"><span class="font-semibold text-primary">18 / 25</span><span class="text-secondary">resolved today</span></div></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Elena Rostova" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSXOpNZiW_RTzibxYlARbX5tIO65Drci_Uhw6YnpIezG0b_lRSnnGD7AufX3j8yqxP-feJoiDIf3Psg9XerQkVXAqS7XV7x0aWuHhm7r0eLswBOUj0JYAc2wwTOkgs9w1ejF_Wm2qR_5tMvHGeJljnBQ5SwLLtdRW_MmgFkj6CMdIuy0xlQaQ-LSft2UQGKpEzBwYM8191GW1S3Zluu380LjEmo34LpPRbFF5qxHr"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-tight font-semibold">Elena Rostova</span><span class="font-label-xs text-label-xs text-secondary leading-tight">Senior Support Lead</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="p-6 md:p-8 flex flex-col gap-6 max-w-[1600px] mx-auto w-full">
+<!-- Section 1: Dashboard Header & Telemetry Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Team &amp; System Analytics</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+            Live synced 2m ago
+          </span>
+</div>
+<p class="font-body-md text-body-md text-secondary">
+          Operational performance, AI efficiency impact, and quality telemetry across 24 support agents.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5">
+<!-- Segmented Date Filter -->
+<div class="inline-flex items-center p-1 rounded-lg bg-surface-container-high shadow-sm">
+<button class="px-3 py-1.5 rounded-md font-label-sm text-label-sm font-semibold bg-surface-container-lowest text-primary shadow-sm transition-all">This week</button>
+<button class="px-3 py-1.5 rounded-md font-label-sm text-label-sm text-secondary hover:text-on-surface transition-all">This month</button>
+<button class="px-3 py-1.5 rounded-md font-label-sm text-label-sm text-secondary hover:text-on-surface transition-all">Quarter to Date</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-md font-label-sm text-label-sm text-secondary hover:text-on-surface transition-all">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+            Custom
+          </button>
+</div>
+<!-- Export Action -->
+<button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-all font-label-sm text-label-sm shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">download</span>
+          Export CSV / Report
+        </button>
+</div>
+</div>
+<!-- Section 2: 5 KPI Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Total Tickets</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>+10.3%
+          </span>
+</div>
+<div class="mt-3">
+<div class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">1,428</div>
+<div class="font-label-xs text-label-xs text-secondary mt-1">vs 1,294 last week</div>
+</div>
+<div class="mt-3 pt-3 flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Normalized volume</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Auto-Resolved %</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>+5.2%
+          </span>
+</div>
+<div class="mt-3">
+<div class="font-headline-xl text-headline-xl text-primary-container font-semibold tracking-tight">41.6%</div>
+<div class="font-label-xs text-label-xs text-secondary mt-1">594 without human touch</div>
+</div>
+<div class="mt-3 pt-3 flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px] text-primary">auto_awesome</span>
+<span>AI deflection up</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Avg Resolution Time</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span>-28.5%
+          </span>
+</div>
+<div class="mt-3">
+<div class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">18m 42s</div>
+<div class="font-label-xs text-label-xs text-secondary mt-1">down from 26m 10s</div>
+</div>
+<div class="mt-3 pt-3 flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px] text-emerald-600">speed</span>
+<span>Faster first-touch match</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Escalation Rate</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span>-1.4%
+          </span>
+</div>
+<div class="mt-3">
+<div class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">3.8%</div>
+<div class="font-label-xs text-label-xs text-secondary mt-1">54 escalated to Tier 2/3</div>
+</div>
+<div class="mt-3 pt-3 flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified_user</span>
+<span>Well within &lt;5% SLA</span>
+</div>
+</div>
+<!-- KPI 5 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">AI Accuracy</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>+1.8%
+          </span>
+</div>
+<div class="mt-3">
+<div class="font-headline-xl text-headline-xl text-primary font-semibold tracking-tight">96.2%</div>
+<div class="font-label-xs text-label-xs text-secondary mt-1">draft sign-off fidelity</div>
+</div>
+<div class="mt-3 pt-3 flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px] text-primary">thumb_up</span>
+<span>Zero hallucinations logged</span>
+</div>
+</div>
+</div>
+<!-- Section 3: Middle Section - Split Grid (Left/Center Charts 70%, Right AI Panel 30%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left Column (~70% = 8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Line Chart Card: Tickets Over Time by Category -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Tickets Over Time by Category</h2>
+<p class="font-body-sm text-body-sm text-secondary">7-day volume breakdown across primary problem domains</p>
+</div>
+<!-- Category Legend Pills -->
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center gap-1.5 text-secondary font-label-xs text-label-xs font-medium cursor-pointer">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span> Auth &amp; SSO
+              </span>
+<span class="inline-flex items-center gap-1.5 text-secondary font-label-xs text-label-xs font-medium cursor-pointer">
+<span class="w-2.5 h-2.5 rounded-full bg-sky-500"></span> Billing &amp; Invoicing
+              </span>
+<span class="inline-flex items-center gap-1.5 text-secondary font-label-xs text-label-xs font-medium cursor-pointer">
+<span class="w-2.5 h-2.5 rounded-full bg-indigo-400"></span> API &amp; Webhooks
+              </span>
+<span class="inline-flex items-center gap-1.5 text-secondary font-label-xs text-label-xs font-medium cursor-pointer">
+<span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span> Account Settings
+              </span>
+</div>
+</div>
+<!-- Crisp SVG Chart with Peak Tooltip at Thursday -->
+<div class="relative w-full h-[260px] select-none">
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 760 220">
+<defs>
+<lineargradient id="authFill" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#4f46e5" stop-opacity="0.0"></stop>
+</lineargradient>
+<lineargradient id="billingFill" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#0284c7" stop-opacity="0.12"></stop>
+<stop offset="100%" stop-color="#0284c7" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Grid Lines -->
+<line stroke="#f1f5f9" stroke-width="1" x1="40" x2="740" y1="20" y2="20"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="40" x2="740" y1="70" y2="70"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="40" x2="740" y1="120" y2="120"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="40" x2="740" y1="170" y2="170"></line>
+<!-- Y Axis Scale -->
+<text fill="#94a3b8" font-family="Inter" font-size="11" font-weight="500" x="12" y="24">350</text>
+<text fill="#94a3b8" font-family="Inter" font-size="11" font-weight="500" x="12" y="74">250</text>
+<text fill="#94a3b8" font-family="Inter" font-size="11" font-weight="500" x="12" y="124">150</text>
+<text fill="#94a3b8" font-family="Inter" font-size="11" font-weight="500" x="24" y="174">50</text>
+<!-- Account Settings Line (Slate) -->
+<path d="M 60 160 C 170 155, 270 148, 380 152 C 490 156, 600 162, 720 164" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="2"></path>
+<!-- API & Webhooks Line (Violet) -->
+<path d="M 60 145 C 160 140, 260 130, 380 115 C 480 120, 600 135, 720 140" fill="none" stroke="#818cf8" stroke-width="2"></path>
+<!-- Billing & Invoicing (Sky) Area + Line -->
+<path d="M 60 120 C 160 110, 270 95, 380 102 C 500 108, 610 90, 720 110 L 720 180 L 60 180 Z" fill="url(#billingFill)"></path>
+<path d="M 60 120 C 160 110, 270 95, 380 102 C 500 108, 610 90, 720 110" fill="none" stroke="#0284c7" stroke-width="2.2"></path>
+<!-- Auth & SSO (Indigo) Area + Line with Thursday Peak Spike -->
+<path d="M 60 90 C 170 85, 270 70, 390 28 C 490 60, 600 80, 720 95 L 720 180 L 60 180 Z" fill="url(#authFill)"></path>
+<path d="M 60 90 C 170 85, 270 70, 390 28 C 490 60, 600 80, 720 95" fill="none" stroke="#4f46e5" stroke-width="3"></path>
+<!-- Thursday Highlight Guide -->
+<line opacity="0.6" stroke="#4f46e5" stroke-dasharray="3 3" stroke-width="1.5" x1="390" x2="390" y1="20" y2="185"></line>
+<circle cx="390" cy="28" fill="#4f46e5" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<circle cx="390" cy="102" fill="#0284c7" r="3.5"></circle>
+<circle cx="390" cy="115" fill="#818cf8" r="3.5"></circle>
+<!-- X Axis Labels -->
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="50" y="205">Mon</text>
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="160" y="205">Tue</text>
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="270" y="205">Wed</text>
+<text fill="#4f46e5" font-family="Inter" font-size="11" font-weight="600" x="378" y="205">Thu (Peak)</text>
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="495" y="205">Fri</text>
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="605" y="205">Sat</text>
+<text fill="#64748b" font-family="Inter" font-size="11" font-weight="500" x="710" y="205">Sun</text>
+</svg>
+<!-- Floating Hover Tooltip State at Thursday Peak -->
+<div class="absolute top-1 left-[46%] -translate-x-1/2 bg-surface-container-lowest px-3 py-2 rounded-lg shadow-lg pointer-events-none z-10">
+<div class="flex items-center justify-between gap-3 mb-1">
+<span class="font-label-xs text-label-xs text-on-surface font-semibold">Thursday Peak</span>
+<span class="font-label-xs text-label-xs text-primary font-bold">342 total</span>
+</div>
+<div class="flex items-center gap-2 font-label-xs text-label-xs text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Auth &amp; SSO: <strong class="text-on-surface">194</strong></span>
+</div>
+<div class="flex items-center gap-2 font-label-xs text-label-xs text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+<span>Billing: <strong class="text-on-surface">78</strong></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Row of 2 Cards: Recurring Issues & Distribution -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Chart 2: Top 5 Recurring Issues -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Top 5 Recurring Issues</h3>
+<span class="font-label-xs text-label-xs text-secondary">Past 7 days</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-5">Ranked by volume and friction index</p>
+<!-- Progress Bars List -->
+<div class="flex flex-col gap-4">
+<!-- Item 1 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium truncate max-w-[200px]" title="SCIM Okta sync provisioning timeouts">1. SCIM Okta sync timeouts</span>
+<span class="text-secondary font-mono text-xs">312 <span class="text-on-surface-variant font-semibold">(21.8%)</span></span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 21.8%"></div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium truncate max-w-[200px]" title="Stripe invoice webhook 504 gateway">2. Stripe webhook 504 gateway</span>
+<span class="text-secondary font-mono text-xs">248 <span class="text-on-surface-variant font-semibold">(17.3%)</span></span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 17.3%"></div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium truncate max-w-[200px]" title="MFA reset &amp; lost authenticator device">3. MFA reset &amp; lost device</span>
+<span class="text-secondary font-mono text-xs">184 <span class="text-on-surface-variant font-semibold">(12.8%)</span></span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-indigo-400 rounded-full" style="width: 12.8%"></div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium truncate max-w-[200px]" title="Rate limit 429 burst concurrency guidance">4. Rate limit 429 burst triage</span>
+<span class="text-secondary font-mono text-xs">142 <span class="text-on-surface-variant font-semibold">(9.9%)</span></span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-sky-400 rounded-full" style="width: 9.9%"></div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium truncate max-w-[200px]" title="EU VAT invoice reverse charge requests">5. EU VAT reverse charge</span>
+<span class="text-secondary font-mono text-xs">98 <span class="text-on-surface-variant font-semibold">(6.8%)</span></span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-slate-400 rounded-full" style="width: 6.8%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-secondary font-label-xs text-label-xs">
+<span>Remaining 444 categorized in Long Tail</span>
+<a class="text-primary hover:underline font-semibold" href="#">View clustering →</a>
+</div>
+</div>
+<!-- Chart 3: Ticket Sources (Donut Chart) -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ticket Sources</h3>
+<span class="font-label-xs text-label-xs text-secondary">Inbound intake</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-4">Volume distribution by channel</p>
+<div class="flex items-center justify-center gap-6 my-2">
+<!-- SVG Donut Chart -->
+<div class="relative w-36 h-36 flex items-center justify-center flex-shrink-0">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<!-- Donut Track -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#eceef0" stroke-width="12"></circle>
+<!-- Segment 1: In-App Widget 54% (dash: 129 out of 238.7) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#4f46e5" stroke-dasharray="128.9 238.7" stroke-dashoffset="0" stroke-width="12"></circle>
+<!-- Segment 2: Email 32% (dash: 76.4) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#38bdf8" stroke-dasharray="76.4 238.7" stroke-dashoffset="-128.9" stroke-width="12"></circle>
+<!-- Segment 3: API Alerts 10% (dash: 23.8) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#818cf8" stroke-dasharray="23.8 238.7" stroke-dashoffset="-205.3" stroke-width="12"></circle>
+<!-- Segment 4: Slack Connect 4% (dash: 9.5) -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#f59e0b" stroke-dasharray="9.5 238.7" stroke-dashoffset="-229.1" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+<span class="font-headline-md text-headline-md text-on-surface font-bold leading-none">1,428</span>
+<span class="font-label-xs text-label-xs text-secondary mt-0.5">Total</span>
+</div>
+</div>
+<!-- Donut Legend -->
+<div class="flex flex-col gap-2.5 min-w-0">
+<div class="flex items-center justify-between gap-3 text-label-sm font-label-sm">
+<span class="flex items-center gap-1.5 text-on-surface truncate">
+<span class="w-2 h-2 rounded-full bg-primary flex-shrink-0"></span> In-App Widget
+                    </span>
+<span class="text-secondary font-mono font-medium">54%</span>
+</div>
+<div class="flex items-center justify-between gap-3 text-label-sm font-label-sm">
+<span class="flex items-center gap-1.5 text-on-surface truncate">
+<span class="w-2 h-2 rounded-full bg-sky-400 flex-shrink-0"></span> Email
+                    </span>
+<span class="text-secondary font-mono font-medium">32%</span>
+</div>
+<div class="flex items-center justify-between gap-3 text-label-sm font-label-sm">
+<span class="flex items-center gap-1.5 text-on-surface truncate">
+<span class="w-2 h-2 rounded-full bg-indigo-400 flex-shrink-0"></span> API Alerts
+                    </span>
+<span class="text-secondary font-mono font-medium">10%</span>
+</div>
+<div class="flex items-center justify-between gap-3 text-label-sm font-label-sm">
+<span class="flex items-center gap-1.5 text-on-surface truncate">
+<span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span> Slack Connect
+                    </span>
+<span class="text-secondary font-mono font-medium">4%</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-secondary font-label-xs text-label-xs">
+<span>Fastest triage: In-App Widget (4m 10s)</span>
+<span class="text-emerald-700 font-semibold">+8% widget adoption</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (~30% = 4 cols): AI Insights & Root Causes -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-5">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<span class="p-1 rounded-md bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">psychology</span>
+</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">AI System Insights</h2>
+</div>
+<span class="font-label-xs text-label-xs text-secondary px-2 py-0.5 rounded bg-surface-container">Updated 10m ago</span>
+</div>
+<!-- Plain-Language Findings List -->
+<div class="flex flex-col gap-3.5">
+<!-- Finding 1: Amber Alert -->
+<div class="p-3.5 rounded-lg bg-amber-50/60 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-amber-500"></span>
+<span class="font-label-xs text-label-xs text-amber-900 font-semibold uppercase tracking-wider">Root Cause Spike</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Login issues up <strong>40%</strong> since last week – top cause: OTP SMS delivery delay on Twilio carrier route.
+            </p>
+<a class="font-label-xs text-label-xs text-primary font-semibold hover:underline inline-flex items-center gap-1 mt-1" href="#">
+              Inspect cluster (#ALR-402)
+              <span class="material-symbols-outlined text-[13px]">arrow_forward</span>
+</a>
+</div>
+<!-- Finding 2: Positive Deflection -->
+<div class="p-3.5 rounded-lg bg-emerald-50/60 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="font-label-xs text-label-xs text-emerald-900 font-semibold uppercase tracking-wider">Efficiency Gain</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Billing deflection increased by <strong>+18%</strong> following rollout of self-serve prorated refund workflow.
+            </p>
+<span class="font-label-xs text-label-xs text-secondary">Deflected ~110 human touches this week</span>
+</div>
+<!-- Finding 3: Info / Rate Limits -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-xs text-label-xs text-on-surface-variant font-semibold uppercase tracking-wider">Knowledge Gap</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Repetitive rate-limit inquiries detected for Growth tier tenants – AI drafted macro recommended for developer portal docs.
+            </p>
+<span class="font-label-xs text-label-xs text-secondary">Impact: 34 tickets/week</span>
+</div>
+<!-- Finding 4: Shift Sentiment -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-xs text-label-xs text-secondary font-semibold uppercase tracking-wider">Staffing Balance</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Customer sentiment in Integration tickets is <strong>12% lower</strong> on Friday afternoons – consider reallocating 2 Tier-2 reps.
+            </p>
+<span class="font-label-xs text-label-xs text-secondary">Peak queue latency: 29m</span>
+</div>
+</div>
+<!-- AI Copilot Suggestion Box -->
+<div class="mt-2 p-4 rounded-xl bg-gradient-to-br from-primary-fixed/30 to-surface-container-low flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_fix_high</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">Auto-Tuning Suggested</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+            Update <strong>KB-8841</strong> with Okta SCIM v2 schema mapping to deflect an estimated <strong>~65 tickets/week</strong> automatically.
+          </p>
+<div class="flex items-center gap-2 pt-1">
+<button class="w-full py-2 px-3 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-sm text-label-sm font-medium transition-all shadow-sm flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_document</span>
+              Review Suggested Update
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Agent Performance & Velocity Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<!-- Table Header & Controls -->
+<div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Agent Performance &amp; Velocity</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-secondary font-label-xs text-label-xs font-semibold">24 active</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">Individual resolution capacity, AI copilot adoption, and service quality</p>
+</div>
+<div class="flex items-center gap-3">
+<!-- Search input -->
+<div class="relative">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-secondary text-[18px] pointer-events-none">search</span>
+<input class="h-8 pl-8 pr-3 text-on-surface bg-surface-container-low rounded-lg font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-all w-44 sm:w-56" placeholder="Filter agent..." type="text"/>
+</div>
+<!-- Tier Filter Dropdown -->
+<select class="h-8 px-2.5 bg-surface-container-low rounded-lg font-label-sm text-label-sm text-on-surface focus:outline-none cursor-pointer">
+<option>All Tiers</option>
+<option>Tier 1 Specialists</option>
+<option>Tier 2 Leads</option>
+<option>Technical Onboarding</option>
+</select>
+</div>
+</div>
+<!-- Table View -->
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-xs text-label-xs uppercase tracking-wider">
+<th class="py-3 px-5 font-semibold">Agent</th>
+<th class="py-3 px-5 font-semibold">Tickets Resolved</th>
+<th class="py-3 px-5 font-semibold">Auto-Draft Usage</th>
+<th class="py-3 px-5 font-semibold">CSAT Score</th>
+<th class="py-3 px-5 font-semibold">Avg First Response</th>
+<th class="py-3 px-5 font-semibold">Resolution Time</th>
+<th class="py-3 px-5 font-semibold text-right">SLA Adherence</th>
+</tr>
+</thead>
+<tbody class="text-on-surface divide-y-0">
+<!-- Row 1: Elena Rostova -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-3">
+<div class="relative w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional corporate headshot of Elena Rostova, a confident female senior support lead with dark hair in a sleek minimalist slate blazer against a bright architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoMPiH27jhUwNtpvJcY2UPvwpuPVyW1qAA5Z_AfEFK3ro4Dzik-r-O5HKfO7Pu4f_vt4RCV8X27IlTgokfyadOLrAiNMchczMk7I6-WwLei47adAwo8RXG-sB_k105SmzkZk7K4IsOcs6Z5f5Iv1OXCI1teGIeutVSs3J_XjziFrf-5lwbW_sZUloXb90lCYxcDy8iFM1mDmetClzPXStJyhh6BZfdzgUtid39ELmE"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Elena Rostova</span>
+<span class="font-label-xs text-label-xs text-primary font-medium">Senior Support Lead · Tier-2</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold">142</span>
+<div class="w-16 h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 95%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">auto_awesome</span>
+                  94.2%
+                </span>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-amber-600 font-semibold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.96 <span class="text-secondary font-normal">(99%)</span>
+</span>
+</td>
+<td class="py-3.5 px-5 font-mono text-xs text-secondary font-medium">2m 50s</td>
+<td class="py-3.5 px-5 font-mono text-xs text-on-surface font-medium">12m 14s</td>
+<td class="py-3.5 px-5 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> 100%
+                </span>
+</td>
+</tr>
+<!-- Row 2: Marcus Chen -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-3">
+<div class="relative w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of Marcus Chen, an Asian male software customer support specialist wearing modern glasses with friendly and sharp demeanor in a sunlit tech office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnoYAdNbwzgRUFShM8I7hVI4PLyiAXptMvtia1-aYl1XRJlUBIdyrc-b8EvzaTdMDabo2sGLfnf4IPo4WoBnKUDD73PAT3G_xn59-W2jCAVs399f_HAqerxkV1S4rJHtWvLniKLVYE3I60XFXQcKNuxTgHmxhIUKMPheueDqVWg3FCM2Pj_l9Va7sPA-DfA062BmsMK1AkyYsIY0x9oIdYf42F8HsANa98w2H4_w2u"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Marcus Chen</span>
+<span class="font-label-xs text-label-xs text-secondary">Senior Support Specialist</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold">128</span>
+<div class="w-16 h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 84%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">auto_awesome</span>
+                  91.0%
+                </span>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-amber-600 font-semibold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.88 <span class="text-secondary font-normal">(97%)</span>
+</span>
+</td>
+<td class="py-3.5 px-5 font-mono text-xs text-secondary font-medium">3m 15s</td>
+<td class="py-3.5 px-5 font-mono text-xs text-on-surface font-medium">15m 02s</td>
+<td class="py-3.5 px-5 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> 99.4%
+                </span>
+</td>
+</tr>
+<!-- Row 3: Sarah Lin -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-3">
+<div class="relative w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of Sarah Lin, a female technical support engineer with hair tied back wearing a navy crewneck in a modern minimalist workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcHv8viLcfJ6uFJgNZQpdzgSyK1MhkCPlDYn2JzMmvLEeD0634FIsrvu0V5ohAC0Des3g2lksUJUkrv6pI613z3CzBBiL4yifC3FtN_JFgAljB_rqxVlLfL-Bcm_EIGjCavZi01xQmYKL-UpnxDOXHgtGfkppZxOcAyMQ63Qws2-J7MpkrnuDEv8LFM0YUaqhuF5fGfxAn_cgO3pOGDhp8BUqL1cH4E80ygL5CH8Sf"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Sarah Lin</span>
+<span class="font-label-xs text-label-xs text-secondary">Technical Support Engineer</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold">116</span>
+<div class="w-16 h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 76%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">auto_awesome</span>
+                  88.5%
+                </span>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-amber-600 font-semibold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.92 <span class="text-secondary font-normal">(98%)</span>
+</span>
+</td>
+<td class="py-3.5 px-5 font-mono text-xs text-secondary font-medium">4m 02s</td>
+<td class="py-3.5 px-5 font-mono text-xs text-on-surface font-medium">18m 45s</td>
+<td class="py-3.5 px-5 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> 98.8%
+                </span>
+</td>
+</tr>
+<!-- Row 4: David K. -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-3">
+<div class="relative w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of David K., a young European male frontline support specialist smiling calmly in a bright studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3IfZBK6-UU7q_zk57wkSJGvbvVJfYgepQqhbmjwI4i6L6OULNwYaI0eTLSi8QDJVfYLquBEbvGN8T746O2DMULPmXw2MXorhZa2NQISEwAyauR4Nz8y_wP4gw0KHzQqOuQe4lzFzuMvmFDKM9D89H4XoNIg8g89S_kLV3Pae_BIIOZ62hRP46AgAZRdPE-sMAuT9ZDCdlTchzhpATOY0mpubsu_8qutd_mDpkjOR7"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">David K.</span>
+<span class="font-label-xs text-label-xs text-secondary">Tier-1 Support Specialist</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold">134</span>
+<div class="w-16 h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 88%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">auto_awesome</span>
+                  86.4%
+                </span>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-amber-600 font-semibold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.81 <span class="text-secondary font-normal">(95%)</span>
+</span>
+</td>
+<td class="py-3.5 px-5 font-mono text-xs text-secondary font-medium">3m 45s</td>
+<td class="py-3.5 px-5 font-mono text-xs text-on-surface font-medium">16m 20s</td>
+<td class="py-3.5 px-5 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> 97.9%
+                </span>
+</td>
+</tr>
+<!-- Row 5: Chloe Bouchard -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-3">
+<div class="relative w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of Chloe Bouchard, a young French female customer success and onboarding specialist with light brown hair in clean minimal workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUYAJzKwglWQFWG-fuGOAKlJH6Jn65dohNOaGNsdDOz5xiBJU_epMhpZjvmt8S_Kyu1YjfOu_6tinaU9m6V3QHqGQwozB1SCDj5WcZpmIuh7ujwNhvKW42OEoqxsKByDiyGrDVWrkXkTeVbdlljczokOIDdXHfhYFPxFawqWfzS932LhOZS68iVrU07WTkpfdOOFsNAJ_5dWeqdJKcjk4oeFE2mmWHblP7tJciJxzF"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Chloe Bouchard</span>
+<span class="font-label-xs text-label-xs text-secondary">Customer Onboarding &amp; Triage</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold">98</span>
+<div class="w-16 h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 64%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">auto_awesome</span>
+                  92.8%
+                </span>
+</td>
+<td class="py-3.5 px-5">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-amber-600 font-semibold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  4.90 <span class="text-secondary font-normal">(98%)</span>
+</span>
+</td>
+<td class="py-3.5 px-5 font-mono text-xs text-secondary font-medium">2m 30s</td>
+<td class="py-3.5 px-5 font-mono text-xs text-on-surface font-medium">11m 40s</td>
+<td class="py-3.5 px-5 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> 99.6%
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="p-4 bg-surface-container-low/40 flex flex-col sm:flex-row items-center justify-between gap-3 text-secondary font-label-sm text-label-sm">
+<span class="text-secondary">Showing 1 to 5 of 24 agents</span>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface disabled:opacity-40 shadow-sm" disabled="" type="button">Previous</button>
+<span class="px-2 font-mono text-xs text-on-surface font-semibold">1 / 5</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors shadow-sm" type="button">Next</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

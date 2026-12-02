@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface-variant": "#464555", "on-primary-fixed": "#0f0069", "on-error-container": "#93000a", "surface-variant": "#e0e3e5", "on-primary-container": "#dad7ff", "surface-tint": "#4d44e3", "on-tertiary-fixed-variant": "#424751", "surface-container": "#eceef0", "surface-dim": "#d8dadc", "on-secondary-fixed": "#0b1c30", "primary-fixed-dim": "#c3c0ff", "primary-container": "#4f46e5", "secondary-fixed": "#d3e4fe", "background": "#f7f9fb", "on-secondary-fixed-variant": "#38485d", "on-secondary-container": "#54647a", "surface-container-highest": "#e0e3e5", "outline": "#777587", "on-background": "#191c1e", "on-tertiary-fixed": "#171c25", "on-surface": "#191c1e", "on-tertiary": "#ffffff", "error": "#ba1a1a", "secondary-fixed-dim": "#b7c8e1", "primary": "#3525cd", "secondary": "#505f76", "error-container": "#ffdad6", "on-primary-fixed-variant": "#3323cc", "on-error": "#ffffff", "secondary-container": "#d0e1fb", "surface-bright": "#f7f9fb", "on-secondary": "#ffffff", "surface": "#f7f9fb", "inverse-primary": "#c3c0ff", "inverse-surface": "#2d3133", "tertiary": "#434853", "surface-container-low": "#f2f4f6", "inverse-on-surface": "#eff1f3", "surface-container-high": "#e6e8ea", "outline-variant": "#c7c4d8", "surface-container-lowest": "#ffffff", "tertiary-container": "#5b606b", "primary-fixed": "#e2dfff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#c2c6d3", "on-tertiary-container": "#d7dbe8", "tertiary-fixed": "#dee2ef" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter-desktop": "1.25rem", "space-md": "0.75rem", "margin-desktop": "1.5rem", "space-xl": "1.5rem", "margin": "1rem", "space-lg": "1rem" }, "fontFamily": { "headline-xl": ["Inter"], "label-sm": ["Inter"], "body-lg": ["Inter"], "label-xs": ["Inter"], "label-md": ["Inter"], "headline-md": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Inter"], "headline-lg": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "headline-xl": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.015em", "fontWeight": "500" }], "body-lg": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-xs": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 bottom-0 w-60 z-50 flex flex-col bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="SupportIQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC0vKdCkWLWRH-kbmxqDXKg_mXgjfR-kbsRJxJuWENOFzDzEOOdgZO9DpkmKodWV6IuKFFwXu0ryf47Uzyv6b7U_tVhLSkXWbTmO1mmLdpjX4wDcqG6-GstWFscbNWCFW_4i0Gs7LgYKz18_tkVX3sh_o4BRckoVmPCLXrviay3vj-TND6ZuareAfL8kkEPN1ytpuKo_Osej-FsJaHlzV-xbhPZDN1TkJNpao9YYjMKgA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">SupportIQ</span><span class="font-label-xs text-label-xs text-secondary truncate">AI Workspace</span></div></div><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AI</span></div><div class="flex-1 overflow-y-auto px-space-sm py-space-sm"><div class="px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Views &amp; Queues</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inbox" href="#"><span class="font-label-md text-label-md truncate">Inbox</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs">14</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-medium shadow-sm transition-colors" data-path="approval-queue" href="#"><span class="font-label-md text-label-md truncate">Approval Queue</span><span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/20 text-on-primary font-label-xs text-label-xs font-semibold">6</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="escalated" href="#"><span class="font-label-md text-label-md truncate">Escalated</span><span class="px-1.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs">3</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alerts" href="#"><span class="font-label-md text-label-md truncate">Alerts</span></a></nav><div class="mt-space-md px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Intelligence</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analytics" href="#"><span class="font-label-md text-label-md truncate">Analytics</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reports" href="#"><span class="font-label-md text-label-md truncate">Reports</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="font-label-md text-label-md truncate">Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low/50 flex flex-col gap-space-xs"><div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="font-label-sm text-label-sm text-on-surface">Online, ready</span></div><span class="font-label-xs text-label-xs px-1.5 py-0.5 rounded bg-surface-container text-secondary font-mono">⌘K</span></div><div class="flex items-center justify-between px-space-sm pt-1"><button class="inline-flex items-center gap-1.5 text-secondary hover:text-on-surface transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">help_outline</span>Help</button><button class="inline-flex items-center gap-1.5 text-secondary hover:text-error transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">logout</span>Sign out</button></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 z-40 bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex-1 max-w-lg"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span><input class="w-full h-9 pl-9 pr-12 rounded-lg bg-surface-container-low text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Search tickets, customers, AI drafts..." type="text"/><span class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">⌘K</span></div></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-sm px-3 py-1.5 rounded-full bg-surface-container-low"><div class="w-4 h-4 rounded-full border-2 border-secondary-container border-t-primary animate-spin"></div><div class="flex items-baseline gap-1 font-label-sm text-label-sm text-on-surface"><span class="font-semibold text-primary">18 / 25</span><span class="text-secondary">resolved today</span></div></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSXOpNZiW_RTzibxYlARbX5tIO65Drci_Uhw6YnpIezG0b_lRSnnGD7AufX3j8yqxP-feJoiDIf3Psg9XerQkVXAqS7XV7x0aWuHhm7r0eLswBOUj0JYAc2wwTOkgs9w1ejF_Wm2qR_5tMvHGeJljnBQ5SwLLtdRW_MmgFkj6CMdIuy0xlQaQ-LSft2UQGKpEzBwYM8191GW1S3Zluu380LjEmo34LpPRbFF5qxHr"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-tight font-semibold">Elena Rostova</span><span class="font-label-xs text-label-xs text-secondary leading-tight">Senior Support Lead</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive script to update sidebar state seamlessly -->
+<script>
+    (function syncSidebar() {
+      try {
+        const navLinks = document.querySelectorAll('aside nav a');
+        navLinks.forEach(link => {
+          const path = link.getAttribute('data-path');
+          if (path === 'alerts') {
+            link.className = 'group flex items-center justify-between px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-medium shadow-sm transition-colors';
+            if (!link.querySelector('.badge-pill')) {
+              const pill = document.createElement('span');
+              pill.className = 'badge-pill px-1.5 py-0.5 rounded-full bg-error text-on-error font-label-xs text-label-xs font-bold';
+              pill.textContent = '3';
+              link.appendChild(pill);
+            }
+          } else if (path === 'approval-queue') {
+            link.className = 'group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors';
+            const pill = link.querySelector('span:last-child');
+            if (pill) {
+              pill.className = 'px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs';
+            }
+          }
+        });
+      } catch (e) {
+        console.error(e);
+      }
+    })();
+  </script>
+<!-- Main View Container -->
+<div class="px-space-lg lg:px-margin-desktop py-space-xl space-y-space-xl max-w-7xl mx-auto w-full">
+<!-- Top Header: Title, Description & Actions -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">System &amp; Queue Alerts</h1>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            Real-time clustering
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+          Automated anomaly detection, spike thresholds, and cross-tenant blast radius triage for Support Leads.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">tune</span>
+          Detection Rules
+        </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" id="mute-btn" onclick="toggleMute()" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary" id="mute-icon">notifications_paused</span>
+<span id="mute-text">Mute non-critical (1h)</span>
+</button>
+</div>
+</div>
+<!-- Stats & Intelligence Strip -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+<!-- Stat 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-secondary">Active Anomalies</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">3</span>
+<span class="font-label-xs text-label-xs text-error font-semibold flex items-center">
+              1 Critical
+            </span>
+<span class="font-label-xs text-label-xs text-on-secondary-fixed-variant font-medium">
+              · 2 Warnings
+            </span>
+</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-error-container/60 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-secondary">Avg Detection Lead</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">4.2m</span>
+<span class="font-label-xs text-label-xs text-primary font-medium">vs 18m SLA</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-secondary">Resolved Today</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">8</span>
+<span class="font-label-xs text-label-xs text-secondary">spikes mitigated</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</div>
+</div>
+<!-- Quick Status Health Card -->
+<div class="p-space-md rounded-xl bg-primary-container text-on-primary shadow-sm flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-on-primary-container font-semibold">Triage Health</span>
+<div class="font-headline-sm text-headline-sm font-semibold">Auto-Deflection 68%</div>
+<div class="font-label-xs text-label-xs text-on-primary-container">AI Macros Ready</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container-lowest/15 flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+</div>
+</div>
+</div>
+<!-- Filter Bar & Segment Toggles -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0" id="filter-pill-group">
+<button class="filter-tab px-3 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-medium transition-colors shadow-sm" onclick="setFilter('all', this)" type="button">
+          All Severities (3)
+        </button>
+<button class="filter-tab px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium transition-colors" onclick="setFilter('critical', this)" type="button">
+          Critical Only (1)
+        </button>
+<button class="filter-tab px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium transition-colors" onclick="setFilter('billing', this)" type="button">
+          Payment &amp; Billing
+        </button>
+<button class="filter-tab px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium transition-colors" onclick="setFilter('infra', this)" type="button">
+          Auth &amp; SSO
+        </button>
+<button class="filter-tab px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium transition-colors" onclick="setFilter('sentiment', this)" type="button">
+          Customer Sentiment
+        </button>
+</div>
+<div class="flex items-center gap-2 self-end sm:self-auto text-secondary font-label-xs text-label-xs">
+<span>Sorted by:</span>
+<span class="font-semibold text-on-surface">Blast Radius Severity</span>
+</div>
+</div>
+<!-- SECTION: ACTIVE ALERTS -->
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Active Influx Incidents</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs font-semibold">
+            3 open
+          </span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-label-xs text-label-xs">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          Ingesting streams (120 req/s)
+        </div>
+</div>
+<!-- CARD 1: CRITICAL SPIKE (RED ACCENT) -->
+<article class="alert-card relative rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow overflow-hidden" data-category="critical billing">
+<!-- High-Impact Severity Indicator Bar (Left Anchor) -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<div class="p-space-lg pl-6 space-y-space-md">
+<!-- Card Header & Badge -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  Critical Severity
+                </span>
+<span class="font-label-xs text-label-xs text-secondary font-mono">ANOMALY-ST-9921</span>
+<span class="font-label-xs text-label-xs text-on-secondary-fixed-variant bg-surface-container-high px-2 py-0.5 rounded">
+                  Cluster Confidence: 98.4%
+                </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+                Spike detected: 28 'Payment failed' tickets in last hour (+3 in last 5m)
+              </h2>
+</div>
+<!-- Mini Visual Sparkline Chart -->
+<div class="flex items-center gap-3 bg-surface-container-low px-3 py-2 rounded-lg self-start lg:self-auto">
+<div class="flex flex-col text-right">
+<span class="font-label-xs text-label-xs text-secondary">Velocity</span>
+<span class="font-headline-sm text-headline-sm font-bold text-error">+480%</span>
+</div>
+<div class="w-28 h-9 relative">
+<!-- Inline SVG Sparkline -->
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 100 32">
+<defs>
+<lineargradient id="critGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Baseline threshold dotted -->
+<line stroke="#c7c4d8" stroke-dasharray="2 2" stroke-width="1" x1="0" x2="100" y1="24" y2="24"></line>
+<!-- Gradient area under curve -->
+<path d="M 0 24 L 15 24 L 30 23 L 45 22 L 60 18 L 75 8 L 88 5 L 100 2 L 100 32 L 0 32 Z" fill="url(#critGrad)"></path>
+<!-- Spike Path Line -->
+<path d="M 0 24 L 15 24 L 30 23 L 45 22 L 60 18 L 75 8 L 88 5 L 100 2" stroke="#ba1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<!-- Spike Peak Marker -->
+<circle class="animate-ping" cx="100" cy="2" fill="#ba1a1a" r="3.5" style="transform-origin: 100px 2px;"></circle>
+<circle cx="100" cy="2" fill="#ba1a1a" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Metadata Context Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm p-3 rounded-lg bg-surface-container-low/70 text-on-surface">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Root Signal</span>
+<span class="font-label-sm text-label-sm font-semibold truncate text-on-surface">Stripe Webhook 504 Gateway Timeouts</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">First Detected</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface">14:12 UTC (48m ago)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Tenant Blast Scope</span>
+<span class="font-label-sm text-label-sm font-semibold text-error">14 Enterprise Accounts Impacted</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Suggested Next Step</span>
+<span class="font-label-sm text-label-sm font-medium text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+                Escalate P0 Incident
+              </span>
+</div>
+</div>
+<!-- Scope highlight badge -->
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-xs text-label-xs text-secondary">VIPs Affected:</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-medium">FinScale Corp</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-medium">Vektor Labs</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-medium">Stripe Connect EMEA</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-medium">+11 others</span>
+</div>
+<!-- Sample Clustered Tickets Accordion / List -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-secondary font-label-xs text-label-xs uppercase tracking-wider font-semibold">
+<span>Representative Clustered Tickets (3 of 28)</span>
+<span class="lowercase">semantic similarity &gt; 94%</span>
+</div>
+<div class="space-y-1.5">
+<!-- Ticket 1 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">credit_card_off</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8958</span>
+<span class="font-label-xs text-label-xs text-secondary">· Marcus Vance (FinScale Corp)</span>
+<span class="font-label-xs text-label-xs px-1.5 rounded bg-surface-container-highest text-secondary font-mono">Tier-1 VIP</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "Card charged successfully on our end but subscription invoice shows unpaid webhook failed with 504..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">4m ago</span>
+</div>
+<!-- Ticket 2 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">receipt_long</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8961</span>
+<span class="font-label-xs text-label-xs text-secondary">· Elena Rostova (Vektor Labs)</span>
+<span class="font-label-xs text-label-xs px-1.5 rounded bg-surface-container-highest text-secondary font-mono">20 Seats</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "Payment gateway returned 504 on checkout flow for 20 seats renewal, team blocked from access..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">11m ago</span>
+</div>
+<!-- Ticket 3 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">sync_problem</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8965</span>
+<span class="font-label-xs text-label-xs text-secondary">· David K. (FinTech Global)</span>
+<span class="font-label-xs text-label-xs px-1.5 rounded bg-surface-container-highest text-secondary font-mono">Stripe EU</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "Subscription renewal failed with timeout error code err_stripe_timeout on billing portal checkout..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">18m ago</span>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<div class="pt-2 flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm flex-wrap">
+<!-- Primary Escalation -->
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-error text-on-error font-label-md text-label-md font-semibold hover:bg-error/90 shadow-sm transition-all" onclick="triggerIncidentModal()" type="button">
+<span class="material-symbols-outlined text-[18px]">e911_emergency</span>
+                Escalate to P0 Incident
+                <span class="ml-1 px-1.5 py-0.2 rounded bg-surface-container-lowest/20 text-on-error font-label-xs text-label-xs font-mono">⌘I</span>
+</button>
+<!-- Bulk AI Response Macro -->
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-md text-label-md font-medium transition-colors" onclick="openBulkMacro('Payment Gateway 504 Transient')" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+                Send Bulk AI Reply (28)
+              </button>
+<!-- View Filtered Inbox -->
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-md text-label-md font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">filter_list</span>
+                View All 28 Tickets
+              </button>
+</div>
+<!-- Dismiss / Snooze -->
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">
+                Link to Statuspage
+              </button>
+<button class="px-2.5 py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">
+                Dismiss False Positive
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- CARD 2: WARNING SEVERITY (AMBER ACCENT) -->
+<article class="alert-card relative rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow overflow-hidden" data-category="critical infra">
+<!-- Amber Severity Bar -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-amber-500"></div>
+<div class="p-space-lg pl-6 space-y-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-xs text-label-xs font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                  Warning / High Latency
+                </span>
+<span class="font-label-xs text-label-xs text-secondary font-mono">ANOMALY-SSO-4410</span>
+<span class="font-label-xs text-label-xs text-on-secondary-fixed-variant bg-surface-container-high px-2 py-0.5 rounded">
+                  Category: Authentication &amp; SSO
+                </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+                Unusual latency: SCIM Okta user sync queue backlog &gt; 15m
+              </h2>
+</div>
+<!-- Mini Sparkline (Steady upward climb) -->
+<div class="flex items-center gap-3 bg-surface-container-low px-3 py-2 rounded-lg self-start lg:self-auto">
+<div class="flex flex-col text-right">
+<span class="font-label-xs text-label-xs text-secondary">Trend</span>
+<span class="font-headline-sm text-headline-sm font-bold text-amber-600">+6 tkt/10m</span>
+</div>
+<div class="w-28 h-9 relative">
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 100 32">
+<defs>
+<lineargradient id="warnGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#f59e0b" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Baseline -->
+<line stroke="#c7c4d8" stroke-dasharray="2 2" stroke-width="1" x1="0" x2="100" y1="20" y2="20"></line>
+<!-- Area -->
+<path d="M 0 28 L 20 26 L 40 22 L 60 17 L 80 12 L 100 8 L 100 32 L 0 32 Z" fill="url(#warnGrad)"></path>
+<!-- Line -->
+<path d="M 0 28 L 20 26 L 40 22 L 60 17 L 80 12 L 100 8" stroke="#d97706" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle cx="100" cy="8" fill="#d97706" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Metadata Context -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm p-3 rounded-lg bg-surface-container-low/70 text-on-surface">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Affected Tickets</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">14 tickets in queue</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">First Seen</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface">14:35 UTC (25m ago)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Root Cause Hypothesis</span>
+<span class="font-label-sm text-label-sm font-semibold text-amber-700">SCIM API 429 Rate Limiting</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Service Target</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface">Okta &amp; Azure AD Sync</span>
+</div>
+</div>
+<!-- Representative Snippets -->
+<div class="space-y-1.5">
+<div class="text-secondary font-label-xs text-label-xs uppercase tracking-wider font-semibold">
+              Sample Tickets
+            </div>
+<div class="space-y-1.5">
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">group_add</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8949</span>
+<span class="font-label-xs text-label-xs text-secondary">· Sarah Lin (Apex Data)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "New hire provisioning pending for 45 minutes in Okta, agent directory not populating seats..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">7m ago</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">person_remove</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8952</span>
+<span class="font-label-xs text-label-xs text-secondary">· Chloe Bouchard (CloudNest)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "User de-provisioning sync delayed, security audit requires immediate badge revocation confirmation..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">14m ago</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">speed</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8956</span>
+<span class="font-label-xs text-label-xs text-secondary">· Devon Thorne (AeroCloud)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "SCIM API 429 rate limit exceeded during morning sync run, automated provisioning halted..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">22m ago</span>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<div class="pt-2 flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+                View All 14 Tickets
+              </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-md text-label-md font-medium transition-colors" onclick="openBulkMacro('SCIM Rate Limiting Throttle')" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+                Send Bulk Reply
+              </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-md text-label-md font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">lan</span>
+                Link to Service Health
+              </button>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">
+              Dismiss
+            </button>
+</div>
+</div>
+</article>
+<!-- CARD 3: NOTICE / MODERATE (SLATE/INDIGO ACCENT) -->
+<article class="alert-card relative rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow overflow-hidden" data-category="sentiment billing">
+<!-- Slate Indigo Accent Bar -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="p-space-lg pl-6 space-y-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Notice / Sentiment Anomaly
+                </span>
+<span class="font-label-xs text-label-xs text-secondary font-mono">ANOMALY-CSAT-108</span>
+<span class="font-label-xs text-label-xs text-on-secondary-fixed-variant bg-surface-container-high px-2 py-0.5 rounded">
+                  Topic: Pricing &amp; Tier Migration
+                </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+                Sentiment Dip: 8 customer negative sentiment spikes in 'Pricing &amp; Invoicing'
+              </h2>
+</div>
+<!-- Mini Sparkline (Gentle bump) -->
+<div class="flex items-center gap-3 bg-surface-container-low px-3 py-2 rounded-lg self-start lg:self-auto">
+<div class="flex flex-col text-right">
+<span class="font-label-xs text-label-xs text-secondary">CSAT Impact</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">-34% CSAT prob.</span>
+</div>
+<div class="w-28 h-9 relative">
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 100 32">
+<defs>
+<lineargradient id="infoGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4f46e5" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#4f46e5" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<line stroke="#c7c4d8" stroke-dasharray="2 2" stroke-width="1" x1="0" x2="100" y1="18" y2="18"></line>
+<path d="M 0 25 L 20 24 L 40 18 L 60 12 L 80 14 L 100 13 L 100 32 L 0 32 Z" fill="url(#infoGrad)"></path>
+<path d="M 0 25 L 20 24 L 40 18 L 60 12 L 80 14 L 100 13" stroke="#4f46e5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<circle cx="100" cy="13" fill="#4f46e5" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Metadata Context -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm p-3 rounded-lg bg-surface-container-low/70 text-on-surface">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Affected Inquiries</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">8 tickets</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">First Trigger</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface">13:50 UTC (1h 10m ago)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Underlying Prompt Drift</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Q3 Add-on Line Item confusion</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-secondary">Recommended Action</span>
+<span class="font-label-sm text-label-sm font-medium text-primary">Review AI Draft Responses</span>
+</div>
+</div>
+<!-- Representative Snippets -->
+<div class="space-y-1.5">
+<div class="text-secondary font-label-xs text-label-xs uppercase tracking-wider font-semibold">
+              Sample Customer Frustration Signals
+            </div>
+<div class="space-y-1.5">
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">sentiment_dissatisfied</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8930</span>
+<span class="font-label-xs text-label-xs text-secondary">· Liam Vance (Luminary)</span>
+<span class="font-label-xs text-label-xs px-1.5 rounded bg-amber-100 text-amber-800">Frustration: 88%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "Why was there an unexpected $240 charge on today's renewal invoice without an itemized statement?"
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">42m ago</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">sentiment_dissatisfied</span>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-semibold text-primary">#TKT-8934</span>
+<span class="font-label-xs text-label-xs text-secondary">· Tara Sterling (KiteWorks)</span>
+<span class="font-label-xs text-label-xs px-1.5 rounded bg-amber-100 text-amber-800">Frustration: 79%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+                      "Auto-replies sent about our billing dispute failed to address the prorated credit requested last week..."
+                    </p>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary whitespace-nowrap">55m ago</span>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<div class="pt-2 flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">preview</span>
+                Review AI Drafts (8)
+              </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-md text-label-md font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">open_in_new</span>
+                View All 8 Tickets
+              </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-high text-secondary hover:text-on-surface hover:bg-surface-container-highest font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">snooze</span>
+                Snooze (2h)
+              </button>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">
+              Dismiss
+            </button>
+</div>
+</div>
+</article>
+</div>
+<!-- SECTION: RESOLVED ALERTS (ACCORDION / RECENT ACTIVITY) -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<!-- Accordion Header -->
+<button class="w-full p-space-lg flex items-center justify-between hover:bg-surface-container-high/40 transition-colors text-left" onclick="toggleResolvedAccordion()" type="button">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-emerald-600">task_alt</span>
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Resolved Alerts</span>
+<span class="font-label-sm text-label-sm text-secondary">(Today — 8 resolved)</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-xs text-label-xs font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              All systems nominal
+            </span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+<span id="accordion-toggle-text">Collapse</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="accordion-chevron">expand_less</span>
+</div>
+</button>
+<!-- Accordion Body -->
+<div class="px-space-lg pb-space-lg space-y-space-sm" id="resolved-content">
+<!-- Resolved Item 1 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high/50 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
+<div class="min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Spike resolved: EU-West-1 login verification timeouts (42 tickets)</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">Runbook #402 applied</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                Resolved at 13:30 UTC by SRE Infrastructure Team · Bulk deflection completed · Anomaly duration: 34m.
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-auto shrink-0">
+<button class="text-primary hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold inline-flex items-center gap-1" type="button">
+<span>View Post-Mortem</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Resolved Item 2 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high/50 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
+<div class="min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Draft rejection anomaly: AI tone too informal on Enterprise refunds</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">Prompt Guard v2.4</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                Resolved at 11:15 UTC · Prompt instruction guideline updated · Acceptance rate recovered to 96.2%.
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-auto shrink-0">
+<button class="text-primary hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold inline-flex items-center gap-1" type="button">
+<span>Inspect Rules</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Resolved Item 3 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high/50 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-emerald-500 mt-2 shrink-0"></span>
+<div class="min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Queue latency: Japanese locale unassigned tickets backlog &gt; 12</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">Auto-Routing Shift</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                Resolved at 09:40 UTC · Dynamic cross-shift dispatch activated · Queue cleared in 18 minutes.
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-auto shrink-0">
+<button class="text-primary hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold inline-flex items-center gap-1" type="button">
+<span>View Routing Log</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Modal: Incident Escalation Dialog (Clean & Minimal) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/20 backdrop-blur-sm transition-opacity" id="incident-modal">
+<div class="w-full max-w-lg rounded-xl bg-surface-container-lowest shadow-xl p-space-xl space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">e911_emergency</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Declare Major Incident (P0)</h3>
+<p class="font-label-xs text-label-xs text-secondary">Cluster #ANOMALY-ST-9921 · 28 Tickets</p>
+</div>
+</div>
+<button class="text-secondary hover:text-on-surface p-1 rounded-lg" onclick="closeIncidentModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="space-y-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-semibold mb-1">Incident Title</label>
+<input class="w-full h-9 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" type="text" value="[P0-INFRA] Stripe Webhook 504 Timeouts Disrupting Enterprise Checkout"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-semibold mb-1">On-Call Escalation Target</label>
+<select class="w-full h-9 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary">
+<option>Primary SRE Core Services (@sre-lead-emea)</option>
+<option>Payments Infrastructure Engineering (@team-billing)</option>
+<option>Customer Engineering Executive War Room</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface font-semibold mb-1">Statuspage Customer Notice</label>
+<textarea class="w-full p-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" rows="3">We are actively investigating an elevated rate of payment transaction 504 timeouts affecting checkout and license activations. In-flight transactions are being queued safely.</textarea>
+</div>
+<div class="p-3 rounded-lg bg-secondary-container/50 flex items-center justify-between text-on-secondary-container font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">sync_saved_locally</span>
+            Link 28 pending customer tickets to incident tracker
+          </span>
+<input checked="" class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-2">
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-medium hover:bg-surface-container-highest transition-colors" onclick="closeIncidentModal()" type="button">
+          Cancel
+        </button>
+<button class="px-4 py-2 rounded-lg bg-error text-on-error font-label-md text-label-md font-semibold hover:bg-error/90 shadow-sm transition-all flex items-center gap-1.5" onclick="confirmEscalation()" type="button">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+          Broadcast Incident &amp; Page SRE
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Modal: Bulk AI Macro Confirmation -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/20 backdrop-blur-sm transition-opacity" id="bulk-modal">
+<div class="w-full max-w-lg rounded-xl bg-surface-container-lowest shadow-xl p-space-xl space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Bulk AI Auto-Reply</h3>
+<p class="font-label-xs text-label-xs text-secondary" id="bulk-macro-subtitle">Generating tailored replies for 28 tickets</p>
+</div>
+</div>
+<button class="text-secondary hover:text-on-surface p-1 rounded-lg" onclick="closeBulkModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low space-y-2">
+<div class="flex items-center justify-between font-label-xs text-label-xs text-secondary">
+<span class="font-semibold text-primary">AI Macro Template:</span>
+<span>Adaptive Persona: Empathetic &amp; Precise</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface bg-surface-container-lowest p-3 rounded-lg shadow-sm">
+          "Hi {{customer.first_name}}, we noticed your recent transaction encountered a transient gateway delay. Our engineering team is already rectifying webhook sync, and your seats will unlock automatically within 15 minutes without needing to re-enter billing details."
+        </p>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-secondary">
+<span>Approval mode: Lead verification bypass enabled</span>
+<span class="text-emerald-700 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+          99.1% Confidence
+        </span>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-2">
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-medium hover:bg-surface-container-highest transition-colors" onclick="closeBulkModal()" type="button">
+          Cancel
+        </button>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container shadow-sm transition-all flex items-center gap-1.5" onclick="executeBulkReply()" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+          Dispatch to 28 Customers
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript logic for micro-interactions -->
+<script>
+    // Keyboard shortcut Cmd+I / Ctrl+I to open escalation modal
+    document.addEventListener('keydown', function(e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'i') {
+        e.preventDefault();
+        triggerIncidentModal();
+      }
+    });
+
+    function toggleMute() {
+      const btn = document.getElementById('mute-btn');
+      const text = document.getElementById('mute-text');
+      const icon = document.getElementById('mute-icon');
+      if (text.textContent.includes('Mute')) {
+        text.textContent = 'Muted for 59m';
+        btn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+        icon.textContent = 'volume_off';
+      } else {
+        text.textContent = 'Mute non-critical (1h)';
+        btn.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+        icon.textContent = 'notifications_paused';
+      }
+    }
+
+    function toggleResolvedAccordion() {
+      const body = document.getElementById('resolved-content');
+      const chevron = document.getElementById('accordion-chevron');
+      const toggleText = document.getElementById('accordion-toggle-text');
+      if (body.classList.contains('hidden')) {
+        body.classList.remove('hidden');
+        chevron.style.transform = 'rotate(0deg)';
+        toggleText.textContent = 'Collapse';
+      } else {
+        body.classList.add('hidden');
+        chevron.style.transform = 'rotate(180deg)';
+        toggleText.textContent = 'Expand';
+      }
+    }
+
+    function setFilter(category, buttonEl) {
+      // Toggle button styling
+      const tabs = document.querySelectorAll('.filter-tab');
+      tabs.forEach(t => {
+        t.className = 'filter-tab px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-medium transition-colors';
+      });
+      buttonEl.className = 'filter-tab px-3 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-medium transition-colors shadow-sm';
+
+      // Filter cards
+      const cards = document.querySelectorAll('.alert-card');
+      cards.forEach(card => {
+        const catAttr = card.getAttribute('data-category') || '';
+        if (category === 'all' || catAttr.includes(category)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function triggerIncidentModal() {
+      const modal = document.getElementById('incident-modal');
+      modal.classList.remove('hidden');
+    }
+
+    function closeIncidentModal() {
+      const modal = document.getElementById('incident-modal');
+      modal.classList.add('hidden');
+    }
+
+    function confirmEscalation() {
+      alert('P0 Incident declared. PagerDuty on-call paged and war-room bridge created.');
+      closeIncidentModal();
+    }
+
+    function openBulkMacro(macroName) {
+      const modal = document.getElementById('bulk-modal');
+      document.getElementById('bulk-macro-subtitle').textContent = 'Applying macro: ' + macroName;
+      modal.classList.remove('hidden');
+    }
+
+    function closeBulkModal() {
+      const modal = document.getElementById('bulk-modal');
+      modal.classList.add('hidden');
+    }
+
+    function executeBulkReply() {
+      alert('Bulk replies queued. AI agent is executing staggered dispatches.');
+      closeBulkModal();
+    }
+  </script>
+</div></main></div></body></html>
