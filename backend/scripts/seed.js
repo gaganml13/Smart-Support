@@ -3,6 +3,11 @@
 const { seedPassword } = require('../src/config/env');
 const { connectDB, disconnectDB } = require('../src/config/db');
 const User = require('../src/models/User');
+const Invite = require('../src/models/Invite');
+const Team = require('../src/models/Team');
+const { ensureAccessData, roleByName } = require('../src/services/access.service');
+const { teamForCategory } = require('../src/services/routing.service');
+const { LEGACY_ROLE_NAMES } = require('../src/utils/permissions');
 const Ticket = require('../src/models/Ticket');
 const Counter = require('../src/models/Counter');
 
@@ -76,15 +81,18 @@ async function seed() {
   }
 
   await connectDB();
-  await Promise.all([User.deleteMany({}), Ticket.deleteMany({}), Counter.deleteMany({})]);
+  await Promise.all([User.deleteMany({}), Invite.deleteMany({}), Ticket.deleteMany({}), Counter.deleteMany({}), Team.deleteMany({})]);
   await Promise.all([User.syncIndexes(), Ticket.syncIndexes()]);
+  await ensureAccessData(); // roles and the default teams
 
   const users = {};
   for (const u of USERS) {
-    const user = new User(u);
+    const user = new User({ name: u.name, email: u.email, roleId: (await roleByName(LEGACY_ROLE_NAMES[u.role]))._id });
     await user.setPassword(seedPassword);
     await user.save();
     users[u.role] = user;
+    // This small demo has no real team structure: everyone is in every team
+    await Team.updateMany({}, { $addToSet: u.role === 'agent' ? { memberIds: user._id } : { leadIds: user._id, memberIds: user._id } });
   }
 
   // Oldest first so ticket numbers follow creation time
@@ -107,6 +115,7 @@ async function seed() {
       confidence: t.conf,
       keywordsHighlighted: t.kw || [],
       status: t.status,
+      team: (await teamForCategory(t.cat))?._id,
       conversation: [{ from: t.email, body: t.body, sentAt: createdAt }],
       createdAt,
       updatedAt: createdAt,

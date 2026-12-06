@@ -111,4 +111,24 @@ async function health() {
   return request('get', '/health', undefined, 2000);
 }
 
-module.exports = { classify, embed, similar, health, MlServiceError };
+/**
+ * Retrain with agent corrections. The ML service keeps the new model only if it is more accurate.
+ * @param {Array<{text: string, category: string}>} corrections
+ * @returns {Promise<{accepted: boolean, version: number, accuracy: number, previous_accuracy: number,
+ *   n_corrections: number, n_skipped: number}>}
+ */
+async function retrain(corrections) {
+  if (!Array.isArray(corrections) || !corrections.length) throw badInput('retrain: corrections must be a non-empty array');
+  const data = await request('post', '/retrain', { corrections }, ml.retrainTimeoutMs);
+  if (typeof data?.accepted !== 'boolean' || typeof data?.accuracy !== 'number') throw badResponse('/retrain');
+  return data;
+}
+
+/** @returns {Promise<{current_version: number|null, versions: object[], runs: object[]}>} */
+async function modelHistory() {
+  const data = await request('get', '/model-history');
+  if (!Array.isArray(data?.versions)) throw badResponse('/model-history');
+  return data;
+}
+
+module.exports = { classify, embed, similar, health, retrain, modelHistory, MlServiceError };

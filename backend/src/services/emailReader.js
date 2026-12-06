@@ -5,6 +5,7 @@ const Ticket = require('../models/Ticket');
 const { email } = require('../config/env');
 const { CLOSED_STATUSES } = require('../utils/constants');
 const { stripReply } = require('../utils/emailCleaner');
+const { enqueue } = require('./pipeline');
 const log = require('../utils/logger')('email-reader');
 
 const TICKET_REF = /\bTKT-(\d+)\b/i;
@@ -124,8 +125,10 @@ async function processMessage(client, uid) {
     body,
     messageId,
     conversation: [{ from: fromAddress, body, sentAt, messageId }],
+    automation: { state: 'queued' },
   });
   log.info('Ticket created from email', { ...meta, ticket: ticket.ticketNumber });
+  enqueue(ticket._id); // classify, draft and route in the background
   return 'created';
 }
 

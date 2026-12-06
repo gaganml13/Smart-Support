@@ -7,6 +7,8 @@ FastAPI service that classifies support tickets and finds similar ones.
 | `POST /classify` | `{"text": "..."}` | `category`, `confidence` (max class probability), `priority` (low/medium/high/critical), `sentiment` (positive/neutral/negative), `sentiment_score` (VADER compound), `keywords` (top 5 terms behind the prediction), `priority_reasons`, `model_version` |
 | `POST /embed` | `{"texts": ["...", "..."]}` (1-256) | `{"model", "dim": 384, "embeddings": [[...], ...]}` (unit length) |
 | `POST /similar` | `{"text": "...", "candidates": [{"id": "...", "text": "..."}], "top_k": 3}` | `{"results": [{"id", "score"}]}`, best 3 by cosine similarity |
+| `POST /retrain` | `{"corrections": [{"text": "...", "category": "..."}]}` | `accepted`, `version`, `accuracy`, `previous_accuracy`, `n_corrections`, ... |
+| `GET /model-history` | | accuracy, date and corrections of every model version, plus recent retrain runs |
 | `GET /health` | | `status` ("ok" or "degraded"), what is loaded, model version |
 | `GET /model-info` | | registry entry of the loaded model, available versions, embedding model, priority rules |
 
@@ -62,6 +64,19 @@ This prints the classification report, the confusion matrix and the accuracy, th
 - `data/test_set.csv`: the 20% stratified hold-out, kept to compare retrained models later.
 
 `python train.py --C 2` changes regularisation. Compare runs in `registry.json`.
+
+## Retraining with agent corrections
+
+The backend calls `POST /retrain` every Sunday at 2 AM with the categories agents corrected. `retrain.py`:
+
+1. adds them to `data/corrections.csv` (all corrections so far; the latest one for a text wins),
+2. trains on `data/tickets.csv` minus the fixed test set, plus the corrections weighted 2x,
+3. evaluates the candidate and the live model on the same `data/test_set.csv`,
+4. only if accuracy is strictly higher, saves `model_v<N+1>.joblib`, updates `registry.json` and switches the running API to it. No restart needed.
+
+Backend categories are mapped onto the dataset's labels (for example `billing` to `billing_inquiry`). A category the model has no label for is added once it has 10 corrections. Every attempt, accepted or not, is listed under `runs` in `registry.json`. To run it by hand: `python retrain.py corrections.json` (a running API then needs a restart).
+
+`/retrain` has no authentication: keep the service bound to localhost or a private network. Running `train.py` again creates a new test set, and its model ignores the corrections until the next retrain.
 
 ## 4. Run the API
 
@@ -123,6 +138,7 @@ npm run ml -- similar "can't log in" "password reset not arriving" "where is my 
 ml-service/
   app.py              FastAPI app (loads models once at startup)
   train.py            training + model registry
+  retrain.py          retraining with agent corrections
   text_utils.py       text cleaning shared by data prep, training and the API
   data/prepare_data.py
   data/*.csv          your Kaggle file, tickets.csv, test_set.csv (not committed)

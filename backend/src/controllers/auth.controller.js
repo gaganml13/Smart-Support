@@ -1,35 +1,86 @@
-const ApiError = require('../utils/ApiError');
-const { isEmail, isNonEmptyString } = require('../utils/validators');
-const { ROLES } = require('../utils/constants');
-const { registerUser, loginUser, signToken } = require('../services/auth.service');
+const { loginUser, signToken, signRefreshToken, refreshAccess } = require('../services/auth.service');
+const { signUp, googleSignIn, needsSetup } = require('../services/account.service');
+const { cookieSecure, refreshTokenDays } = require('../config/env');
 
-// POST /api/auth/register
-// Anyone can self-register as an agent; only a logged-in manager can assign lead/manager
+// httpOnly: page scripts can't read it. Path-scoped so it's only sent to /api/auth/*.
+// SameSite=Lax: browsers don't attach it to cross-site POSTs (CSRF).
+const REFRESH_COOKIE = 'siq_refresh';
+const cookieOptions = () => ({
+  httpOnly: true,
+  secure: cookieSecure,
+  sameSite: 'lax',
+  path: '/api/auth',
+});
+
+function setRefreshCookie(res, user) {
+  res.cookie(REFRESH_COOKIE, signRefreshToken(user), {
+    ...cookieOptions(),
+    maxAge: refreshTokenDays * 24 * 60 * 60 * 1000,
+  });
+}
+
+// Minimal Cookie header parser (avoids a dependency for one cookie)
+function readCookie(req, name) {
+  for (const part of (req.headers.cookie || '').split(';')) {
+    const i = part.indexOf('=');
+    if (i > -1 && part.slice(0, i).trim() === name) {
+      try {
+        return decodeURIComponent(part.slice(i + 1).trim());
+      } catch {
+        return null;
+      }
+    }
+  }
+  return null;
+}
+
+// Same session as a normal login: access token in the body, refresh token in the cookie
+function startSession(res, user, status = 200) {
+  setRefreshCookie(res, user);
+  res.status(status).json({ user, token: signToken(user) });
+}
+
+// GET /api/auth/setup-status -> { needsSetup } (true until the first account exists)
+async function setupStatus(_req, res) {
+  res.json({ needsSetup: await needsSetup() });
+}
+
+// POST /api/auth/register { name, email, password, confirmPassword, inviteToken? }
+// The role comes from the server's sign-up rules (services/account.service.js), never the client
 async function register(req, res) {
-  const { name, email, password, role = 'agent' } = req.body || {};
+  startSession(res, await signUp(req.body), 201);
+}
 
-  if (!isNonEmptyString(name, 100)) throw ApiError.badRequest('name is required');
-  if (!isEmail(email)) throw ApiError.badRequest('A valid email is required');
-  if (typeof password !== 'string' || password.length < 8) {
-    throw ApiError.badRequest('password must be at least 8 characters');
-  }
-  if (!ROLES.includes(role)) throw ApiError.badRequest(`role must be one of: ${ROLES.join(', ')}`);
-  if (role !== 'agent' && req.user?.role !== 'manager') {
-    throw ApiError.forbidden('Only a manager can create lead or manager accounts');
-  }
-
-  const user = await registerUser({ name: name.trim(), email, password, role });
-  res.status(201).json({ user, token: signToken(user) });
+// POST /api/auth/google { credential } (Google ID token)
+async function google(req, res) {
+  const { user, created } = await googleSignIn(req.body.credential);
+  startSession(res, user, created ? 201 : 200);
 }
 
 // POST /api/auth/login
 async function login(req, res) {
   const { email, password } = req.body || {};
-  if (!isEmail(email) || typeof password !== 'string' || !password) {
-    throw ApiError.badRequest('email and password are required');
-  }
   const { user, token } = await loginUser(email, password);
+  setRefreshCookie(res, user);
   res.json({ user, token });
 }
 
-module.exports = { register, login };
+// POST /api/auth/refresh  (refresh cookie) -> { user, token }; also renews the cookie
+async function refresh(req, res) {
+  try {
+    const { user, token } = await refreshAccess(readCookie(req, REFRESH_COOKIE));
+    setRefreshCookie(res, user);
+    res.json({ user, token });
+  } catch (err) {
+    res.clearCookie(REFRESH_COOKIE, cookieOptions());
+    throw err;
+  }
+}
+
+// POST /api/auth/logout -> clears the refresh cookie
+async function logout(_req, res) {
+  res.clearCookie(REFRESH_COOKIE, cookieOptions());
+  res.status(204).end();
+}
+
+module.exports = { setupStatus, register, login, google, refresh, logout };

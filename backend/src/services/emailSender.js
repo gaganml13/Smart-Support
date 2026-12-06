@@ -116,7 +116,7 @@ async function sendReply(ticket, body, { sentBy = 'agent' } = {}) {
  * @param {string} subject
  * @param {string} html  trusted HTML fragment, wrapped in the email layout
  */
-async function sendInternal(to, subject, html) {
+async function sendInternal(to, subject, html, { attachments } = {}) {
   if (!to || (Array.isArray(to) && !to.length)) throw new Error('Recipient is required');
   if (!subject) throw new Error('Subject is required');
 
@@ -127,6 +127,7 @@ async function sendInternal(to, subject, html) {
       subject,
       html: renderInternalEmail({ html, subject }),
       text: htmlToText(html),
+      attachments,
       headers: { 'Auto-Submitted': 'auto-generated' },
     });
     log.info('Internal email sent', { to, subject, messageId: info.messageId });

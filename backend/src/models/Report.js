@@ -8,7 +8,10 @@ const reportSchema = new mongoose.Schema(
     periodEnd: { type: Date, required: true },
     metrics: { type: mongoose.Schema.Types.Mixed, default: {} },
     insights: { type: [String], default: [] },
-    pdfPath: { type: String },
+    pdfPath: { type: String }, // file name inside REPORTS_DIR
+    emailedTo: { type: [String], default: [] },
+    emailedAt: { type: Date },
+    emailError: { type: String },
   },
   { timestamps: true, versionKey: false }
 );

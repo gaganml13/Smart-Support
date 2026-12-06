@@ -6,7 +6,7 @@ function notFound(req, _res, next) {
   next(ApiError.notFound(`Route not found: ${req.method} ${req.originalUrl}`));
 }
 
-// Central error handler: maps known errors to clean JSON responses
+// Central error handler. Every error response is { error: { code, message, details? } }.
 // eslint-disable-next-line no-unused-vars
 function errorHandler(err, _req, res, _next) {
   let status = err.status || 500;
@@ -35,7 +35,9 @@ function errorHandler(err, _req, res, _next) {
 
   res.status(status).json({
     error: {
-      message: status >= 500 && nodeEnv === 'production' ? 'Internal server error' : message,
+      code: ApiError.codeFor(status),
+      // Hide unexpected 5xx details in production; deliberate ApiErrors (e.g. 503 mail not configured) stay readable
+      message: status >= 500 && nodeEnv === 'production' && !(err instanceof ApiError) ? 'Internal server error' : message,
       ...(details && { details }),
     },
   });

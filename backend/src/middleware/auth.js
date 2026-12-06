@@ -35,11 +35,12 @@ async function optionalAuth(req, _res, next) {
   next();
 }
 
-// Usage: requireRole('lead', 'manager'); must run after requireAuth
-const requireRole = (...roles) => (req, _res, next) => {
+// Usage: requirePermission('analytics.view'); the user needs ANY of the listed permissions.
+// Must run after requireAuth.
+const requirePermission = (...permissions) => (req, _res, next) => {
   if (!req.user) throw ApiError.unauthorized();
-  if (!roles.includes(req.user.role)) throw ApiError.forbidden();
+  if (!req.user.can(...permissions)) throw ApiError.forbidden();
   next();
 };
 
-module.exports = { requireAuth, optionalAuth, requireRole };
+module.exports = { requireAuth, optionalAuth, requirePermission };

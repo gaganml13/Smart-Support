@@ -14,6 +14,7 @@ import logging
 import os
 import re
 import sys
+import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
@@ -30,6 +31,7 @@ from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer  # noqa: E4
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # saved models reference text_utils.normalize
+from retrain import RetrainError, retrain  # noqa: E402
 from text_utils import basic_clean  # noqa: E402
 
 MODELS_DIR = ROOT / "models"
@@ -41,12 +43,28 @@ CORS_ORIGINS = [o.strip() for o in
 
 log = logging.getLogger("uvicorn.error")
 
-# Loaded once at startup
-ml = {"classifier": None, "model_entry": None, "feature_names": None,
+# Loaded at startup. "model" is (pipeline, registry entry, feature names), swapped in one
+# assignment so a request never sees parts of two versions.
+ml = {"model": None,
       "embedder": None, "embed_dim": None, "vader": SentimentIntensityAnalyzer()}
 
 
+retrain_lock = threading.Lock()
+
+
 # ---------------------------------------------------------------- startup
+def set_model(pipeline, entry):
+    ml["model"] = (pipeline, entry, pipeline.named_steps["tfidf"].get_feature_names_out())
+    log.info("Classifier v%s loaded (accuracy %.3f, %d classes)",
+             entry["version"], entry["accuracy"], len(entry["classes"]))
+
+
+def read_registry() -> dict:
+    if not REGISTRY.exists():
+        return {"latest": None, "models": []}
+    return json.loads(REGISTRY.read_text(encoding="utf-8"))
+
+
 def load_classifier():
     if not REGISTRY.exists():
         log.warning("No models/registry.json yet. Run: python train.py  (/classify returns 503 until then)")
@@ -63,11 +81,7 @@ def load_classifier():
     except Exception as exc:  # missing/corrupt file, version mismatch...
         log.error("Could not load classifier: %s", exc)
         return
-    ml["classifier"] = pipeline
-    ml["model_entry"] = entry
-    ml["feature_names"] = pipeline.named_steps["tfidf"].get_feature_names_out()
-    log.info("Classifier v%s loaded (accuracy %.3f, %d classes)",
-             entry["version"], entry["accuracy"], len(entry["classes"]))
+    set_model(pipeline, entry)
 
 
 def load_embedder():
@@ -146,9 +160,9 @@ def priority_of(text: str, compound: float, category: str) -> tuple[str, list[st
 
 
 # ---------------------------------------------------------------- keywords
-def top_keywords(x_row, class_idx: int, k: int = 5) -> list[str]:
+def top_keywords(pipeline, names, x_row, class_idx: int, k: int = 5) -> list[str]:
     """Terms that pushed the prediction most: TF-IDF value x the class's coefficient."""
-    coef = ml["classifier"].named_steps["clf"].coef_
+    coef = pipeline.named_steps["clf"].coef_
     if coef.shape[0] == 1:  # binary model keeps one row, for classes_[1]
         weights = coef[0] if class_idx == 1 else -coef[0]
     else:
@@ -156,7 +170,6 @@ def top_keywords(x_row, class_idx: int, k: int = 5) -> list[str]:
 
     cols, values = x_row.indices, x_row.data
     contrib = values * weights[cols]
-    names = ml["feature_names"]
 
     keywords, seen_words = [], set()
     for i in np.argsort(-contrib):
@@ -195,6 +208,15 @@ class EmbedIn(BaseModel):
     texts: list[AnyText] = Field(min_length=1, max_length=256)
 
 
+class Correction(BaseModel):
+    text: Text
+    category: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=100)]
+
+
+class RetrainIn(BaseModel):
+    corrections: list[Correction] = Field(min_length=1, max_length=100_000)
+
+
 class Candidate(BaseModel):
     id: str | int
     text: AnyText
@@ -215,8 +237,8 @@ def require(name: str, hint: str):
 # ---------------------------------------------------------------- endpoints
 @app.post("/classify", response_model=ClassifyOut)
 def classify(body: ClassifyIn):
-    pipeline = require("classifier", "No trained model loaded. Run python data/prepare_data.py and "
-                                     "python train.py, then restart the service.")
+    pipeline, entry, names = require("model", "No trained model loaded. Run python data/prepare_data.py "
+                                              "and python train.py, then restart the service.")
     x = pipeline.named_steps["tfidf"].transform([body.text])
     proba = pipeline.named_steps["clf"].predict_proba(x)[0]
     idx = int(np.argmax(proba))
@@ -232,10 +254,42 @@ def classify(body: ClassifyIn):
         priority=priority,
         sentiment=sentiment,
         sentiment_score=compound,
-        keywords=top_keywords(x.tocsr(), idx),  # one row, so .indices/.data are that row's terms
+        keywords=top_keywords(pipeline, names, x.tocsr(), idx),  # one row, so .indices/.data are that row's terms
         priority_reasons=reasons,
-        model_version=ml["model_entry"]["version"],
+        model_version=entry["version"],
     )
+
+
+@app.post("/retrain")
+def retrain_model(body: RetrainIn):
+    """Retrain with corrections; the new model goes live (no restart) only if it is more accurate."""
+    if not retrain_lock.acquire(blocking=False):
+        raise HTTPException(status_code=409, detail="A retrain is already running")
+    try:
+        pipeline, entry, _ = require("model", "No trained model loaded; train one with train.py first.")
+        result, new_pipeline, new_entry = retrain([c.model_dump() for c in body.corrections], pipeline, entry)
+        if new_pipeline is not None:
+            set_model(new_pipeline, new_entry)
+    except RetrainError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    finally:
+        retrain_lock.release()
+    log.info("Retrain %s: accuracy %.4f vs %.4f, %d corrections, live v%s",
+             "accepted" if result["accepted"] else "rejected", result["accuracy"],
+             result["previous_accuracy"], result["n_corrections"], result["version"])
+    return result
+
+
+@app.get("/model-history")
+def model_history():
+    registry = read_registry()
+    fields = ("version", "accuracy", "macro_f1", "date", "n_train", "n_test")
+    return {
+        "current_version": ml["model"][1]["version"] if ml["model"] else None,
+        "versions": [{**{k: m.get(k) for k in fields}, "n_corrections": m.get("n_corrections", 0)}
+                     for m in registry["models"]],
+        "runs": registry.get("runs", [])[-20:],
+    }
 
 
 @app.post("/embed")
@@ -259,23 +313,21 @@ def similar(body: SimilarIn):
 
 @app.get("/health")
 def health():
-    classifier_ok = ml["classifier"] is not None
+    classifier_ok = ml["model"] is not None
     embedder_ok = ml["embedder"] is not None
     return {
         "status": "ok" if classifier_ok and embedder_ok else "degraded",
         "classifier_loaded": classifier_ok,
         "embedder_loaded": embedder_ok,
-        "model_version": ml["model_entry"]["version"] if classifier_ok else None,
+        "model_version": ml["model"][1]["version"] if classifier_ok else None,
     }
 
 
 @app.get("/model-info")
 def model_info():
-    versions = []
-    if REGISTRY.exists():
-        versions = [m["version"] for m in json.loads(REGISTRY.read_text(encoding="utf-8"))["models"]]
+    versions = [m["version"] for m in read_registry()["models"]]
     return {
-        "classifier": ml["model_entry"],
+        "classifier": ml["model"][1] if ml["model"] else None,
         "available_versions": versions,
         "embedding_model": {"name": EMBEDDING_MODEL, "dim": ml["embed_dim"],
                             "loaded": ml["embedder"] is not None},

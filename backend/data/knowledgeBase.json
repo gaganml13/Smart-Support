@@ -1,0 +1,102 @@
+{
+  "billing": [
+    {
+      "id": "billing-duplicate-charge",
+      "question": "I was charged twice for my subscription",
+      "keywords": ["charged twice", "double charge", "duplicate charge", "charged two times", "billed twice"],
+      "answer": "Sorry about the duplicate charge. In most cases the second charge is a temporary card authorisation that your bank releases automatically within 3-5 business days. If it is still on your statement after 5 business days, reply to this email with the last 4 digits of the card and the date of both charges, and our billing team will refund the duplicate in full."
+    },
+    {
+      "id": "billing-invoice-download",
+      "question": "Where can I download my invoice or receipt?",
+      "keywords": ["invoice", "receipt", "pdf", "download invoice", "billing history"],
+      "answer": "You can download every invoice as a PDF from Settings > Billing > Billing history. Click the invoice date to open it, then select Download PDF. Invoices are created on the day each payment is taken."
+    },
+    {
+      "id": "billing-update-details",
+      "question": "How do I update my billing address, VAT number or payment card?",
+      "keywords": ["billing address", "vat", "tax number", "update card", "change card", "payment method"],
+      "answer": "You can update your payment card, billing address and VAT number in Settings > Billing > Payment details. Changes apply to all future invoices. Invoices that were already issued cannot be edited, but our billing team can reissue them on request."
+    }
+  ],
+  "technical": [
+    {
+      "id": "technical-page-not-loading",
+      "question": "The dashboard or a page is blank or not loading",
+      "keywords": ["not loading", "blank page", "white screen", "won't load", "stuck loading", "browser"],
+      "answer": "Please try these steps, which fix most loading problems: 1) refresh the page with Ctrl+Shift+R (Cmd+Shift+R on Mac), 2) clear your browser cache and cookies for our site, 3) disable browser extensions such as ad blockers, and 4) try a private window or another browser. If the page is still blank, reply with your browser name and version and a screenshot, and our technical team will investigate."
+    },
+    {
+      "id": "technical-app-crash",
+      "question": "The mobile app crashes or closes when I open it",
+      "keywords": ["crash", "crashes", "app closes", "keeps closing", "freezes", "mobile app"],
+      "answer": "Please update the app to the latest version from the App Store or Google Play, then restart your phone. If the app still crashes, uninstall and reinstall it; your data is stored in your account and will not be lost. If the problem continues, reply with your phone model and operating system version so our technical team can investigate."
+    },
+    {
+      "id": "technical-export",
+      "question": "My CSV export is empty or incomplete",
+      "keywords": ["export", "csv", "download data", "empty file", "spreadsheet"],
+      "answer": "Exports only include records that match the filters currently applied on the page. Please clear all filters and the date range, then export again. Large exports are emailed to you as a download link instead of downloading straight away, and the link stays valid for 24 hours."
+    }
+  ],
+  "account": [
+    {
+      "id": "account-password-reset",
+      "question": "How do I reset my password? The reset link expired",
+      "keywords": ["password", "reset", "forgot password", "reset link", "link expired"],
+      "answer": "To reset your password, select Forgot password on the sign-in page and enter your account email. The reset link is valid for 30 minutes and only the most recent link works, so please use the newest email if you requested more than one. If the email does not arrive within 10 minutes, check your spam folder."
+    },
+    {
+      "id": "account-verification-code",
+      "question": "I am not receiving my login verification or 2FA code",
+      "keywords": ["verification code", "2fa", "two-factor", "login code", "sms", "authenticator", "locked out"],
+      "answer": "Verification codes can take up to 2 minutes to arrive, and only the most recent code is valid. Please check that the phone number in your profile is correct and that your phone has signal. If you set up backup codes, you can use one of those to sign in. If you still cannot sign in, reply to this email and our team will verify your identity and help you regain access."
+    },
+    {
+      "id": "account-invite-teammate",
+      "question": "How do I invite a teammate to my workspace?",
+      "keywords": ["invite", "teammate", "add user", "add member", "new user", "workspace"],
+      "answer": "Workspace admins can invite teammates from Settings > Team > Invite member. Enter their email address and choose a role. The invitation is valid for 7 days, and the new member appears in your team list once they accept."
+    }
+  ],
+  "shipping": [
+    {
+      "id": "shipping-order-late",
+      "question": "My order has not arrived or tracking is not updating",
+      "keywords": ["not arrived", "hasn't arrived", "late", "tracking", "where is my order", "delayed", "parcel"],
+      "answer": "Standard delivery takes 3-7 business days from dispatch, and tracking can take up to 48 hours to update after the parcel is handed to the courier. If your order is more than 3 business days past its estimated delivery date, reply with your order number and our shipping team will open an investigation with the courier."
+    },
+    {
+      "id": "shipping-change-address",
+      "question": "Can I change the delivery address for my order?",
+      "keywords": ["change address", "delivery address", "shipping address", "wrong address"],
+      "answer": "The delivery address can be changed while the order status is still Processing. Go to Orders, open the order and select Edit address. Once the order has shipped, the address can no longer be changed here, but you can use the courier's tracking page to request a redirect."
+    },
+    {
+      "id": "shipping-damaged",
+      "question": "My package arrived damaged",
+      "keywords": ["damaged", "broken", "crushed", "cracked", "arrived damaged"],
+      "answer": "We are sorry your package arrived damaged. Please reply with your order number and photos of the item and the packaging. Once our shipping team has reviewed them, we will send a free replacement or issue a refund, whichever you prefer. You do not need to return the damaged item unless we ask you to."
+    }
+  ],
+  "refund": [
+    {
+      "id": "refund-request",
+      "question": "How do I request a refund?",
+      "keywords": ["refund", "money back", "cancel and refund", "reimburse"],
+      "answer": "Purchases can be refunded within 14 days of payment. Reply to this email with your order or invoice number and the reason for the refund, and our team will review your request. Approved refunds go back to the original payment method."
+    },
+    {
+      "id": "refund-status",
+      "question": "My refund was approved but I have not received it",
+      "keywords": ["refund status", "not received refund", "refund processed", "statement", "still waiting refund"],
+      "answer": "Approved refunds are sent back to the original payment method straight away, but banks usually take 5-10 business days to show them on your statement. If it has been more than 10 business days since your refund was approved, reply to this email and we will send you the refund reference so your bank can trace it."
+    },
+    {
+      "id": "refund-plan-change",
+      "question": "I upgraded to the annual plan by mistake and want a refund",
+      "keywords": ["annual", "upgraded by mistake", "wrong plan", "switch back", "monthly"],
+      "answer": "If you upgraded to the annual plan by mistake, we can switch you back to monthly billing and refund the difference, as long as the request is made within 14 days of the upgrade. Reply to confirm you would like this, and our billing team will make the change."
+    }
+  ]
+}

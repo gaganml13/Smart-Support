@@ -1,6 +1,6 @@
 const express = require('express');
 const cors = require('cors');
-const { corsOrigins } = require('./config/env');
+const { corsOrigins, trustProxy } = require('./config/env');
 const routes = require('./routes');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 
@@ -8,7 +8,8 @@ const { notFound, errorHandler } = require('./middleware/errorHandler');
 const app = express();
 
 app.disable('x-powered-by');
-app.use(cors({ origin: corsOrigins }));
+if (trustProxy) app.set('trust proxy', trustProxy);
+app.use(cors({ origin: corsOrigins, credentials: true })); // credentials: refresh cookie
 app.use(express.json({ limit: '1mb' }));
 
 app.use('/api', routes);
