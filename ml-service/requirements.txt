@@ -1,0 +1,8 @@
+# Pinned so saved models (models/*.joblib) load with the scikit-learn that trained them.
+fastapi==0.165.0
+uvicorn==0.55.0
+scikit-learn==1.9.1
+pandas==3.1.2
+joblib==1.6.0
+sentence-transformers==6.3.0
+vaderSentiment==3.3.2

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface-variant": "#464555", "on-primary-fixed": "#0f0069", "on-error-container": "#93000a", "surface-variant": "#e0e3e5", "on-primary-container": "#dad7ff", "surface-tint": "#4d44e3", "on-tertiary-fixed-variant": "#424751", "surface-container": "#eceef0", "surface-dim": "#d8dadc", "on-secondary-fixed": "#0b1c30", "primary-fixed-dim": "#c3c0ff", "primary-container": "#4f46e5", "secondary-fixed": "#d3e4fe", "background": "#f7f9fb", "on-secondary-fixed-variant": "#38485d", "on-secondary-container": "#54647a", "surface-container-highest": "#e0e3e5", "outline": "#777587", "on-background": "#191c1e", "on-tertiary-fixed": "#171c25", "on-surface": "#191c1e", "on-tertiary": "#ffffff", "error": "#ba1a1a", "secondary-fixed-dim": "#b7c8e1", "primary": "#3525cd", "secondary": "#505f76", "error-container": "#ffdad6", "on-primary-fixed-variant": "#3323cc", "on-error": "#ffffff", "secondary-container": "#d0e1fb", "surface-bright": "#f7f9fb", "on-secondary": "#ffffff", "surface": "#f7f9fb", "inverse-primary": "#c3c0ff", "inverse-surface": "#2d3133", "tertiary": "#434853", "surface-container-low": "#f2f4f6", "inverse-on-surface": "#eff1f3", "surface-container-high": "#e6e8ea", "outline-variant": "#c7c4d8", "surface-container-lowest": "#ffffff", "tertiary-container": "#5b606b", "primary-fixed": "#e2dfff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#c2c6d3", "on-tertiary-container": "#d7dbe8", "tertiary-fixed": "#dee2ef" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter-desktop": "1.25rem", "space-md": "0.75rem", "margin-desktop": "1.5rem", "space-xl": "1.5rem", "margin": "1rem", "space-lg": "1rem" }, "fontFamily": { "headline-xl": ["Inter"], "label-sm": ["Inter"], "body-lg": ["Inter"], "label-xs": ["Inter"], "label-md": ["Inter"], "headline-md": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Inter"], "headline-lg": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "headline-xl": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.015em", "fontWeight": "500" }], "body-lg": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-xs": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 bottom-0 w-60 z-50 flex flex-col bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="SupportIQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC0vKdCkWLWRH-kbmxqDXKg_mXgjfR-kbsRJxJuWENOFzDzEOOdgZO9DpkmKodWV6IuKFFwXu0ryf47Uzyv6b7U_tVhLSkXWbTmO1mmLdpjX4wDcqG6-GstWFscbNWCFW_4i0Gs7LgYKz18_tkVX3sh_o4BRckoVmPCLXrviay3vj-TND6ZuareAfL8kkEPN1ytpuKo_Osej-FsJaHlzV-xbhPZDN1TkJNpao9YYjMKgA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">SupportIQ</span><span class="font-label-xs text-label-xs text-secondary truncate">AI Workspace</span></div></div><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AI</span></div><div class="flex-1 overflow-y-auto px-space-sm py-space-sm"><div class="px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Views &amp; Queues</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a aria-current="page" class="group flex items-center justify-between px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-medium rounded-lg" data-path="inbox" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">inbox</span><span class="font-label-md text-label-md truncate">Inbox</span></div><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs">14</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="approval-queue" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">rule</span><span class="font-label-md text-label-md truncate">Approval Queue</span></div><span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">6</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="escalated" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">priority_high</span><span class="font-label-md text-label-md truncate">Escalated</span></div><span class="px-1.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs">3</span></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alerts" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">notifications_active</span><span class="font-label-md text-label-md truncate">Alerts</span></div></a></nav><div class="mt-space-md px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Intelligence</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analytics" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">insights</span><span class="font-label-md text-label-md truncate">Analytics</span></div></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reports" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">bar_chart</span><span class="font-label-md text-label-md truncate">Reports</span></div></a><a class="group flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><div class="flex items-center gap-space-sm min-w-0"><span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-on-surface transition-colors">settings</span><span class="font-label-md text-label-md truncate">Settings</span></div></a></nav></div><div class="p-space-sm bg-surface-container-low/50 flex flex-col gap-space-xs"><div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="font-label-sm text-label-sm text-on-surface">Online, ready</span></div><span class="font-label-xs text-label-xs px-1.5 py-0.5 rounded bg-surface-container text-secondary font-mono">⌘K</span></div><div class="flex items-center justify-between px-space-sm pt-1"><button class="inline-flex items-center gap-1.5 text-secondary hover:text-on-surface transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">help_outline</span>Help</button><button class="inline-flex items-center gap-1.5 text-secondary hover:text-error transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">logout</span>Sign out</button></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 z-40 bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex-1 max-w-lg"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span><input class="w-full h-9 pl-9 pr-12 rounded-lg bg-surface-container-low text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Search tickets, customers, AI drafts..." type="text"/><span class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">⌘K</span></div></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-sm px-3 py-1.5 rounded-full bg-surface-container-low"><div class="w-4 h-4 rounded-full border-2 border-secondary-container border-t-primary animate-spin"></div><div class="flex items-baseline gap-1 font-label-sm text-label-sm text-on-surface"><span class="font-semibold text-primary">18 / 25</span><span class="text-secondary">resolved today</span></div></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSXOpNZiW_RTzibxYlARbX5tIO65Drci_Uhw6YnpIezG0b_lRSnnGD7AufX3j8yqxP-feJoiDIf3Psg9XerQkVXAqS7XV7x0aWuHhm7r0eLswBOUj0JYAc2wwTOkgs9w1ejF_Wm2qR_5tMvHGeJljnBQ5SwLLtdRW_MmgFkj6CMdIuy0xlQaQ-LSft2UQGKpEzBwYM8191GW1S3Zluu380LjEmo34LpPRbFF5qxHr"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-tight font-semibold">Elena Rostova</span><span class="font-label-xs text-label-xs text-secondary leading-tight">Senior Support Lead</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="grid grid-cols-12 gap-gutter-desktop p-margin-desktop min-h-[calc(100vh-4rem)]">
+<!-- LEFT PANE: Filterable Ticket Queue -->
+<div class="col-span-12 xl:col-span-4 flex flex-col gap-space-md">
+<!-- Top Queue Metric Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">inbox</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Tier-1 Live Queue</span>
+<span class="font-label-sm text-label-sm text-secondary">8 awaiting reply · Avg response 4m</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+          Live Sync
+        </div>
+</div>
+<!-- Quick View Filter Bar -->
+<div class="bg-surface-container-lowest p-space-xs rounded-xl shadow-sm flex items-center gap-1 overflow-x-auto">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm text-center transition-all flex items-center justify-center gap-1.5 whitespace-nowrap shadow-sm" type="button">
+<span>All Open</span>
+<span class="bg-on-primary/20 px-1.5 py-0.2 rounded-full text-label-xs font-mono">14</span>
+</button>
+<button class="flex-1 py-1.5 px-3 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface font-label-sm text-label-sm text-center transition-all flex items-center justify-center gap-1.5 whitespace-nowrap" type="button">
+<span>VIP</span>
+<span class="bg-surface-container px-1.5 py-0.2 rounded-full text-label-xs font-mono text-on-surface-variant">3</span>
+</button>
+<button class="flex-1 py-1.5 px-3 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface font-label-sm text-label-sm text-center transition-all flex items-center justify-center gap-1.5 whitespace-nowrap" type="button">
+<span>Unassigned</span>
+<span class="bg-surface-container px-1.5 py-0.2 rounded-full text-label-xs font-mono text-on-surface-variant">4</span>
+</button>
+<button class="py-1.5 px-2.5 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface font-label-sm text-label-sm transition-all" title="Mentions" type="button">
+<span class="material-symbols-outlined text-[18px] align-middle">alternate_email</span>
+</button>
+</div>
+<!-- Search & Sort Row -->
+<div class="flex items-center gap-2">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-secondary text-[18px]">search</span>
+<input class="w-full h-9 pl-9 pr-3 rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-secondary font-body-sm text-body-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/20" placeholder="Filter subject or customer..." type="text"/>
+</div>
+<button class="h-9 px-3 rounded-lg bg-surface-container-lowest text-secondary hover:text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1 shrink-0" type="button">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+<span>SLA</span>
+</button>
+</div>
+<!-- Ticket Feed List -->
+<div class="flex flex-col gap-2 overflow-y-auto max-h-[calc(100vh-16rem)] pr-0.5">
+<!-- SELECTED ITEM: FinScale Corp -->
+<div class="p-3.5 rounded-xl bg-primary-fixed/20 shadow-sm cursor-pointer transition-all relative overflow-hidden flex flex-col gap-2">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-start justify-between gap-2 pl-1">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold shrink-0">
+                FS
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Marcus Vance</span>
+<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-label-xs text-label-xs font-semibold uppercase tracking-wider">VIP</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary truncate">FinScale Corp · Enterprise</span>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary shrink-0">4m ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface line-clamp-2 pl-1 font-medium">
+            Stripe webhook failure causing seat provisioning delay for batch sync
+          </p>
+<div class="flex items-center justify-between pl-1 pt-1">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+              </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-error-container text-on-error-container font-label-xs text-label-xs font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span> Anxious
+              </span>
+</div>
+<span class="font-label-xs text-label-xs text-error font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> 34m SLA
+            </span>
+</div>
+</div>
+<!-- TICKET ITEM 2: Nexus Dynamics -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low shadow-sm cursor-pointer transition-all flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center font-bold shrink-0">
+                ND
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Sara Lindqvist</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary truncate">Nexus Dynamics · Scale</span>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary shrink-0">19m ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            API token rotation triggered unexpected 401 on background ingestion pipeline
+          </p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px]">chat</span> Slack
+              </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-secondary font-label-xs text-label-xs font-medium">
+                Neutral
+              </span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> 1h 45m SLA
+            </span>
+</div>
+</div>
+<!-- TICKET ITEM 3: HyperFlow -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low shadow-sm cursor-pointer transition-all flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center font-bold shrink-0">
+                HF
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Tariq K. Mansoor</span>
+<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-label-xs text-label-xs font-semibold uppercase tracking-wider">VIP</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary truncate">HyperFlow · Growth</span>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary shrink-0">38m ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Inquiry regarding custom SAML 2.0 endpoint mapping with Okta tenants
+          </p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px]">public</span> Web
+              </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 font-label-xs text-label-xs font-medium">
+                Positive
+              </span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> 2h 12m SLA
+            </span>
+</div>
+</div>
+<!-- TICKET ITEM 4: CloudNest Labs -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low shadow-sm cursor-pointer transition-all flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center font-bold shrink-0">
+                CN
+              </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Chloe Bouchard</span>
+<span class="font-label-xs text-label-xs text-secondary truncate">CloudNest Labs · Startup</span>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-secondary shrink-0">1h ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Need manual tax invoice generation for Q3 European VAT compliance
+          </p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+              </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-high text-secondary font-label-xs text-label-xs font-medium">
+                Neutral
+              </span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> 3h 05m SLA
+            </span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT PANE: Workspace, Active Thread & AI Copilot -->
+<div class="col-span-12 xl:col-span-8 flex flex-col gap-space-md">
+<!-- Conversation Ticket Header Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-secondary font-mono font-label-xs text-label-xs">#TKT-8942</span>
+<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-label-xs text-label-xs font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> VIP Customer
+            </span>
+<span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">alarm</span> 34m SLA remaining
+            </span>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-9 px-3 rounded-lg bg-surface-container-low text-secondary hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">person_add</span> Assign
+            </button>
+<button class="h-9 px-3.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-sm text-label-sm font-medium flex items-center gap-1.5 shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">done_all</span> Send &amp; Resolve <span class="opacity-70 text-label-xs font-mono">⌘↵</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h1 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+            Stripe webhook failure causing seat provisioning delay
+          </h1>
+<div class="flex items-center gap-3 font-body-sm text-body-sm text-secondary">
+<span class="text-on-surface font-medium">Marcus Vance</span>
+<span>·</span>
+<span>m.vance@finscale.io</span>
+<span>·</span>
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Enterprise Tier (450 Seats)</span>
+</div>
+</div>
+</div>
+<!-- Main Conversation Thread Panel -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-lg flex-1">
+<!-- Contextual Notification Pill -->
+<div class="flex items-center justify-center">
+<div class="px-3 py-1 rounded-full bg-surface-container-low text-secondary font-label-xs text-label-xs flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">info</span>
+            FinScale recently migrated from Monthly Pro to Annual Enterprise billing plan
+          </div>
+</div>
+<!-- Incoming Message Bubble: Marcus -->
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-semibold text-label-sm shrink-0">
+            MV
+          </div>
+<div class="flex flex-col gap-1.5 flex-1">
+<div class="flex items-baseline gap-2">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Marcus Vance</span>
+<span class="font-label-xs text-label-xs text-secondary">Today at 10:14 AM via Email</span>
+</div>
+<div class="p-space-md rounded-2xl rounded-tl-none bg-surface-container-low text-on-surface font-body-md text-body-md leading-relaxed shadow-sm">
+<p>Hi Support Team,</p>
+<p class="mt-2">
+                We upgraded our organization to 450 seats this morning through the self-serve portal. The Stripe invoice shows paid ($4,200.00), but our SSO user synchronization is still reporting that the tenant is capped at our previous 150-seat threshold.
+              </p>
+<p class="mt-2">
+                Our onboarded engineering leads are currently locked out of workspace channels. Is there a manual sync trigger on your end, or can you look at our tenant ID: <code class="bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface font-mono text-label-sm">finscale-prod-us-east</code>?
+              </p>
+</div>
+</div>
+</div>
+<!-- System Audit Log Bubble -->
+<div class="my-space-xs mx-auto w-full max-w-xl p-3 rounded-lg bg-surface-container-low/70 flex items-center justify-between text-secondary font-label-xs text-label-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">bolt</span>
+<span>Stripe Webhook Event ID: <span class="font-mono text-on-surface">evt_3M19aB2Lp8z</span> status reported <strong>200 OK</strong></span>
+</div>
+<span class="font-mono text-secondary">10:15 AM</span>
+</div>
+<!-- AI COPILOT SMART SUGGESTION BOX -->
+<div class="rounded-xl bg-primary-fixed/20 p-space-md flex flex-col gap-space-sm shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">AI Suggested Response</span>
+<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-xs text-label-xs font-semibold">98% Confidence</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-secondary hover:text-on-surface text-label-xs font-label-xs flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span> Adjust Tone
+              </button>
+<button class="text-secondary hover:text-on-surface text-label-xs font-label-xs flex items-center gap-1 transition-colors" id="regenerateBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">sync</span> Regenerate
+              </button>
+</div>
+</div>
+<div class="flex items-center gap-2 text-secondary font-label-xs text-label-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">menu_book</span>
+<span>Grounding Sources:</span>
+<span class="bg-surface-container-lowest px-2 py-0.5 rounded shadow-sm text-on-surface font-mono">Runbook: Provisioning Error #402</span>
+<span class="bg-surface-container-lowest px-2 py-0.5 rounded shadow-sm text-on-surface font-mono">Stripe Seat Reconciliation API</span>
+</div>
+<div class="p-3 bg-surface-container-lowest rounded-lg text-on-surface font-body-sm text-body-sm leading-relaxed shadow-sm">
+            "I checked your tenant (<code class="bg-surface-container-high px-1 py-0.5 rounded text-on-surface font-mono">finscale-prod-us-east</code>) and identified that the Stripe invoice succeeded, but the background provisioning worker queued behind a webhook concurrency lock. I have manually flushed the sync queue, and your 450 seats are now active immediately."
+          </div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-xs text-label-xs text-secondary">Action ready: Flushes tenant cache &amp; sends confirmation</span>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm font-medium hover:bg-primary transition-all flex items-center gap-1.5 shadow-sm" id="applyDraftBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">south</span> Insert into Composer
+              </button>
+</div>
+</div>
+</div>
+<!-- REPLY COMPOSER -->
+<div class="mt-auto pt-space-xs flex flex-col gap-2">
+<!-- Formatting & Macro Toolbar -->
+<div class="flex items-center justify-between px-space-xs text-secondary">
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center justify-center transition-colors" title="Bold" type="button">
+<span class="material-symbols-outlined text-[18px]">format_bold</span>
+</button>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center justify-center transition-colors" title="Italic" type="button">
+<span class="material-symbols-outlined text-[18px]">format_italic</span>
+</button>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center justify-center transition-colors" title="Code" type="button">
+<span class="material-symbols-outlined text-[18px]">code</span>
+</button>
+<button class="w-8 h-8 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center justify-center transition-colors" title="Link" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<span class="w-px h-4 bg-surface-container-highest mx-1"></span>
+<button class="px-2 py-1 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center gap-1 text-label-xs font-label-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">bookmark</span> Macros
+              </button>
+<button class="px-2 py-1 rounded-lg hover:bg-surface-container hover:text-on-surface flex items-center gap-1 text-label-xs font-label-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">attach_file</span> Attach
+              </button>
+</div>
+<div class="flex items-center gap-2 font-label-xs text-label-xs">
+<span class="flex items-center gap-1 text-emerald-600 font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> AI Assistant Armed
+              </span>
+</div>
+</div>
+<!-- Rich Textarea -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<textarea class="w-full bg-transparent resize-none text-on-surface font-body-md text-body-md focus:outline-none placeholder:text-secondary leading-relaxed" id="replyBox" placeholder="Write a response or press Tab to accept AI draft..." rows="5">Hi Marcus,
+
+Thank you for reaching out, and apologies for the friction here during your upgrade!
+
+I verified your account for tenant finscale-prod-us-east. While the Stripe payment completed normally, our seat provisioning webhook encountered a concurrency hold during our scheduled cluster refresh.
+
+I have executed a manual sync on our backend. Your organization now shows all 450 seats active, and your SSO user mapping with Okta should be operating without restriction.
+
+Please let me know if your engineering leads encounter any remaining hurdles!</textarea>
+<!-- Bottom Action Row inside Composer -->
+<div class="flex items-center justify-between pt-space-sm mt-space-sm bg-surface-container-low">
+<div class="flex items-center gap-2">
+<div class="inline-flex rounded-lg p-0.5 bg-surface-container">
+<button class="px-2.5 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-xs text-label-xs font-medium shadow-sm" type="button">
+                    Public Reply
+                  </button>
+<button class="px-2.5 py-1 rounded-md text-secondary hover:text-on-surface font-label-xs text-label-xs font-medium" type="button">
+                    Internal Note
+                  </button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-9 px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-sm text-label-sm font-medium shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span>Send Response</span>
+<span class="opacity-75 font-mono text-label-xs">⌘↵</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Micro-interaction: Composer insertion & regeneration simulation
+    const draftText = `Hi Marcus,\n\nI checked your tenant (finscale-prod-us-east) and identified that the Stripe invoice succeeded, but the background provisioning worker queued behind a webhook concurrency lock.\n\nI have manually flushed the sync queue, and your 450 seats are now active immediately. Please have your leads retry SSO authentication now!`;
+    
+    const applyBtn = document.getElementById('applyDraftBtn');
+    const replyBox = document.getElementById('replyBox');
+    const regenBtn = document.getElementById('regenerateBtn');
+
+    if (applyBtn && replyBox) {
+      applyBtn.addEventListener('click', () => {
+        replyBox.value = draftText;
+        replyBox.focus();
+        applyBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span> Inserted!';
+        setTimeout(() => {
+          applyBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">south</span> Insert into Composer';
+        }, 1500);
+      });
+    }
+
+    if (regenBtn) {
+      regenBtn.addEventListener('click', () => {
+        regenBtn.classList.add('animate-spin');
+        setTimeout(() => {
+          regenBtn.classList.remove('animate-spin');
+        }, 800);
+      });
+    }
+  </script>
+</div></main></div></body></html>

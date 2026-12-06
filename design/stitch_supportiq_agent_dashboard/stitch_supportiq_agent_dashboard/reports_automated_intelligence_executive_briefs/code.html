@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-on-surface": "#eff1f3", "on-tertiary-fixed": "#171c25", "primary-fixed": "#e2dfff", "on-primary-fixed": "#0f0069", "primary": "#3525cd", "tertiary": "#434853", "background": "#f7f9fb", "secondary-fixed-dim": "#b7c8e1", "inverse-surface": "#2d3133", "tertiary-fixed": "#dee2ef", "on-tertiary-container": "#d7dbe8", "tertiary-fixed-dim": "#c2c6d3", "on-tertiary": "#ffffff", "secondary": "#505f76", "surface-variant": "#e0e3e5", "on-secondary-fixed-variant": "#38485d", "error": "#ba1a1a", "surface-container-highest": "#e0e3e5", "on-error-container": "#93000a", "on-primary-container": "#dad7ff", "surface-container-low": "#f2f4f6", "surface-container": "#eceef0", "on-primary": "#ffffff", "primary-fixed-dim": "#c3c0ff", "on-surface": "#191c1e", "outline": "#777587", "on-primary-fixed-variant": "#3323cc", "on-secondary": "#ffffff", "outline-variant": "#c7c4d8", "surface": "#f7f9fb", "surface-bright": "#f7f9fb", "tertiary-container": "#5b606b", "secondary-fixed": "#d3e4fe", "on-tertiary-fixed-variant": "#424751", "surface-tint": "#4d44e3", "surface-dim": "#d8dadc", "on-background": "#191c1e", "error-container": "#ffdad6", "primary-container": "#4f46e5", "surface-container-high": "#e6e8ea", "on-secondary-container": "#54647a", "on-error": "#ffffff", "on-surface-variant": "#464555", "inverse-primary": "#c3c0ff", "surface-container-lowest": "#ffffff", "secondary-container": "#d0e1fb", "on-secondary-fixed": "#0b1c30" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-desktop": "1.25rem", "space-xl": "1.5rem", "margin-desktop": "1.5rem", "space-lg": "1rem", "margin": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-md": "0.75rem", "space-sm": "0.5rem" }, "fontFamily": { "label-sm": ["Inter"], "headline-lg": ["Inter"], "label-xs": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Inter"], "headline-sm": ["Inter"], "body-sm": ["Inter"] }, "fontSize": { "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.015em", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-xs": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-xl": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-sm": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 bottom-0 w-60 z-50 flex flex-col bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="SupportIQ Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC0vKdCkWLWRH-kbmxqDXKg_mXgjfR-kbsRJxJuWENOFzDzEOOdgZO9DpkmKodWV6IuKFFwXu0ryf47Uzyv6b7U_tVhLSkXWbTmO1mmLdpjX4wDcqG6-GstWFscbNWCFW_4i0Gs7LgYKz18_tkVX3sh_o4BRckoVmPCLXrviay3vj-TND6ZuareAfL8kkEPN1ytpuKo_Osej-FsJaHlzV-xbhPZDN1TkJNpao9YYjMKgA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">SupportIQ</span><span class="font-label-xs text-label-xs text-secondary truncate">AI Workspace</span></div></div><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AI</span></div><div class="flex-1 overflow-y-auto px-space-sm py-space-sm"><div class="px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Views &amp; Queues</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="inbox" href="#"><span class="truncate">Inbox</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs">14</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="approval-queue" href="#"><span class="truncate">Approval Queue</span><span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs">6</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="escalated" href="#"><span class="truncate">Escalated</span><span class="px-1.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-xs text-label-xs">3</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="alerts" href="#"><span class="truncate">Alerts</span></a></nav><div class="mt-space-md px-space-sm py-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary">Intelligence</div><nav class="flex flex-col gap-0.5" data-active-classes="bg-primary-container text-on-primary font-medium rounded-lg"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-medium transition-colors font-label-md text-label-md" data-path="analytics" href="#"><span class="truncate">Analytics</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="reports" href="#"><span class="truncate">Reports</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="settings" href="#"><span class="truncate">Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low/50 flex flex-col gap-space-xs"><div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="font-label-sm text-label-sm text-on-surface">Online, ready</span></div><span class="font-label-xs text-label-xs px-1.5 py-0.5 rounded bg-surface-container text-secondary font-mono">⌘K</span></div><div class="flex items-center justify-between px-space-sm pt-1"><button class="inline-flex items-center gap-1.5 text-secondary hover:text-on-surface transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">help_outline</span>Help</button><button class="inline-flex items-center gap-1.5 text-secondary hover:text-error transition-colors font-label-xs text-label-xs" type="button"><span class="material-symbols-outlined text-[16px]">logout</span>Sign out</button></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 z-40 bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-space-lg flex items-center justify-between gap-space-md"><div class="flex-1 max-w-lg"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span><input class="w-full h-9 pl-9 pr-12 rounded-lg bg-surface-container-low text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Search tickets, customers, AI drafts..." type="text"/><span class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-secondary font-label-xs text-label-xs font-mono">⌘K</span></div></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-sm px-3 py-1.5 rounded-full bg-surface-container-low"><div class="w-4 h-4 rounded-full border-2 border-secondary-container border-t-primary animate-spin"></div><div class="flex items-baseline gap-1 font-label-sm text-label-sm text-on-surface"><span class="font-semibold text-primary">18 / 25</span><span class="text-secondary">resolved today</span></div></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Elena Rostova" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSXOpNZiW_RTzibxYlARbX5tIO65Drci_Uhw6YnpIezG0b_lRSnnGD7AufX3j8yqxP-feJoiDIf3Psg9XerQkVXAqS7XV7x0aWuHhm7r0eLswBOUj0JYAc2wwTOkgs9w1ejF_Wm2qR_5tMvHGeJljnBQ5SwLLtdRW_MmgFkj6CMdIuy0xlQaQ-LSft2UQGKpEzBwYM8191GW1S3Zluu380LjEmo34LpPRbFF5qxHr"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-surface-container-lowest"></span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-tight font-semibold">Elena Rostova</span><span class="font-label-xs text-label-xs text-secondary leading-tight">Senior Support Lead</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive View Script to synchronize sidebar nav active state and interactive previews -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Highlight "Reports" item in sidebar shell dynamically
+      const reportsNav = document.querySelector('aside [data-path="reports"]');
+      const analyticsNav = document.querySelector('aside [data-path="analytics"]');
+      if (reportsNav) {
+        reportsNav.className = "flex items-center justify-between px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-medium transition-colors font-label-md text-label-md";
+      }
+      if (analyticsNav) {
+        analyticsNav.className = "flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md";
+      }
+    });
+
+    function selectReport(element, reportId) {
+      const allCards = document.querySelectorAll(".report-card-item");
+      allCards.forEach((card) => {
+        card.classList.remove("bg-secondary-container/30", "shadow-sm");
+        card.classList.add("bg-surface-container-lowest");
+        const statusIndicator = card.querySelector(".viewing-status-tag");
+        if (statusIndicator) statusIndicator.classList.add("hidden");
+      });
+      element.classList.remove("bg-surface-container-lowest");
+      element.classList.add("bg-secondary-container/30", "shadow-sm");
+      const currentIndicator = element.querySelector(".viewing-status-tag");
+      if (currentIndicator) currentIndicator.classList.remove("hidden");
+    }
+  </script>
+<!-- Main View Container -->
+<div class="p-space-lg md:p-space-xl flex flex-col gap-space-lg max-w-[1720px] mx-auto w-full">
+<!-- Top Context & Action Header -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Executive &amp; Operational Reports</h1>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            Neural Synthesis
+          </span>
+</div>
+<p class="font-body-md text-body-md text-secondary">
+          Automated AI-synthesized intelligence summaries, weekly KPI retrospectives, and SLA compliance briefs.
+        </p>
+</div>
+<!-- Action Button Group -->
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">folder_zip</span>
+          Export All Archive (ZIP)
+        </button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-all font-label-md text-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add_notes</span>
+          Generate On-Demand Report
+        </button>
+</div>
+</div>
+<!-- 2-Column Split Operational Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Delivery Configuration & Report Archive (~58%) -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg min-w-0">
+<!-- Schedule Settings Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col transition-all">
+<!-- Card Header Bar -->
+<div class="px-space-xl py-space-md bg-surface-container-low/60 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule_send</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Automated Delivery &amp; Schedule</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest shadow-sm font-label-xs text-label-xs text-on-surface font-medium">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Active · Next dispatch Monday 08:00 UTC
+              </span>
+</div>
+</div>
+<!-- Configuration Form Body -->
+<div class="p-space-xl flex flex-col gap-space-md">
+<!-- Frequency & Cadence Selectors -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Report Cadence</label>
+<div class="inline-flex p-1 rounded-lg bg-surface-container-low">
+<button class="flex-1 py-1.5 px-2 rounded-md bg-surface-container-lowest font-label-xs text-label-xs text-primary font-semibold shadow-sm transition-all" type="button">
+                    Weekly Digest
+                  </button>
+<button class="flex-1 py-1.5 px-2 rounded-md font-label-xs text-label-xs text-secondary hover:text-on-surface transition-all" type="button">
+                    Monthly Exec
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Dispatch Day</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none">
+<option selected="">Every Monday</option>
+<option>Every Friday</option>
+<option>1st of Month</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2 text-secondary text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Target Time</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none">
+<option selected="">08:00 AM UTC</option>
+<option>12:00 PM UTC</option>
+<option>06:00 PM UTC</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2 text-secondary text-[18px] pointer-events-none">schedule</span>
+</div>
+</div>
+</div>
+<!-- Stakeholder Distribution Multi-Tag -->
+<div class="flex flex-col gap-1.5 pt-1">
+<label class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Automated Distribution List</label>
+<div class="flex flex-wrap items-center gap-1.5 p-2 rounded-lg bg-surface-container-low min-h-[44px]">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-xs text-label-xs shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  elena.rostova@supportiq.io <span class="text-secondary">(You)</span>
+<button class="ml-1 text-secondary hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-xs text-label-xs shadow-sm">
+                  marcus.chen@supportiq.io
+                  <button class="ml-1 text-secondary hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-xs text-label-xs shadow-sm">
+                  exec-team@finscale.io
+                  <button class="ml-1 text-secondary hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-surface-container text-secondary hover:text-on-surface font-label-xs text-label-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span> Add recipient
+                </button>
+</div>
+</div>
+<!-- Delivery Formats & Controls Footer -->
+<div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-md">
+<label class="inline-flex items-center gap-2 cursor-pointer font-body-sm text-body-sm text-on-surface">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span>PDF Attachment</span>
+</label>
+<label class="inline-flex items-center gap-2 cursor-pointer font-body-sm text-body-sm text-on-surface">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span>Executive Email</span>
+</label>
+<label class="inline-flex items-center gap-2 cursor-pointer font-body-sm text-body-sm text-on-surface">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span>Slack #support-leadership</span>
+</label>
+</div>
+<div class="flex items-center gap-space-sm justify-end">
+<span class="font-label-xs text-label-xs text-secondary">Last edited 3 days ago</span>
+<button class="px-3.5 py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-colors" type="button">
+                  Save Schedule
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Report Archive / Listing Section -->
+<div class="flex flex-col gap-space-md">
+<!-- Filter Navigation and Controls Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 overflow-x-auto pb-1 sm:pb-0">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm whitespace-nowrap shadow-sm" type="button">
+                All Reports (24)
+              </button>
+<button class="px-3 py-1.5 rounded-lg text-secondary hover:bg-surface-container-high hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+                Weekly Digest (18)
+              </button>
+<button class="px-3 py-1.5 rounded-lg text-secondary hover:bg-surface-container-high hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+                Monthly Executive (4)
+              </button>
+<button class="px-3 py-1.5 rounded-lg text-secondary hover:bg-surface-container-high hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+                Incident Post-Mortems (2)
+              </button>
+</div>
+<!-- Archive Search -->
+<div class="flex items-center gap-2 shrink-0">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-2.5 text-secondary text-[16px]">search</span>
+<input class="h-8 pl-8 pr-3 rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none shadow-sm w-44 md:w-56" placeholder="Search by date or keyword..." type="text"/>
+</div>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low font-label-xs text-label-xs text-secondary font-medium">
+                2025
+              </span>
+</div>
+</div>
+<!-- Report Items Listing Stack -->
+<div class="flex flex-col gap-space-sm" id="report-items-container">
+<!-- Item 1: SELECTED REPORT -->
+<div class="report-card-item bg-secondary-container/30 rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all cursor-pointer relative group" onclick="selectReport(this, 'W11')">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-xs text-label-xs font-semibold">
+                      Weekly Intelligence Brief · W11
+                    </span>
+<span class="font-label-xs text-label-xs text-secondary">(Mar 10 - Mar 16, 2025)</span>
+<span class="px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-xs text-label-xs font-semibold">Fresh / Latest</span>
+</div>
+<div class="viewing-status-tag inline-flex items-center gap-1 px-2 py-0.5 rounded bg-primary text-on-primary font-label-xs text-label-xs font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                    Viewing Preview
+                  </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+                  AI Deflection surged to <strong class="font-semibold text-primary">41.6% (+5.2%)</strong> while average resolution time dropped to 18m 42s. SCIM Okta sync spike identified as primary friction driver.
+                </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-xs text-label-xs text-secondary">
+<span>Generated Mar 16, 23:59 UTC</span>
+<span>•</span>
+<span>1,428 tickets analyzed</span>
+<span>•</span>
+<span class="text-emerald-700 font-medium">96.2% AI Accuracy</span>
+<span>•</span>
+<span>4 pages</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span> PDF
+                    </button>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="report-card-item bg-surface-container-lowest rounded-xl p-space-lg hover:shadow-md transition-all cursor-pointer relative group" onclick="selectReport(this, 'W10')">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-semibold">
+                      Weekly Intelligence Brief · W10
+                    </span>
+<span class="font-label-xs text-label-xs text-secondary">(Mar 3 - Mar 9, 2025)</span>
+</div>
+<div class="viewing-status-tag hidden inline-flex items-center gap-1 px-2 py-0.5 rounded bg-primary text-on-primary font-label-xs text-label-xs font-medium">
+                    Viewing Preview
+                  </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-snug">
+                  Stripe webhook 504 outage impacted 14 enterprise accounts; bulk AI remediation mitigated SLA breach risk with 99.4% CSAT retention.
+                </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-xs text-label-xs text-secondary">
+<span>Generated Mar 9, 2025</span>
+<span>•</span>
+<span>1,390 tickets analyzed</span>
+<span>•</span>
+<span>3.8% Escalation rate</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span> PDF
+                    </button>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3: Monthly Review -->
+<div class="report-card-item bg-surface-container-lowest rounded-xl p-space-lg hover:shadow-md transition-all cursor-pointer relative group" onclick="selectReport(this, 'M02')">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-xs text-label-xs font-semibold">
+                      Monthly Executive Review · February 2025
+                    </span>
+</div>
+<div class="viewing-status-tag hidden inline-flex items-center gap-1 px-2 py-0.5 rounded bg-primary text-on-primary font-label-xs text-label-xs font-medium">
+                    Viewing Preview
+                  </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-snug">
+                  Monthly ticket volume reached 5,840. Total estimated agent time saved via AI copilot: <strong class="font-semibold text-on-surface">412 hours</strong> ($34,800 operational value).
+                </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-xs text-label-xs text-secondary">
+<span>Generated Mar 1, 2025</span>
+<span>•</span>
+<span>5,840 tickets</span>
+<span>•</span>
+<span>95.8% AI fidelity</span>
+<span>•</span>
+<span>8 pages</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span> PDF
+                    </button>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="report-card-item bg-surface-container-lowest rounded-xl p-space-lg hover:shadow-md transition-all cursor-pointer relative group" onclick="selectReport(this, 'W09')">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-semibold">
+                      Weekly Intelligence Brief · W09
+                    </span>
+<span class="font-label-xs text-label-xs text-secondary">(Feb 24 - Mar 2, 2025)</span>
+</div>
+<div class="viewing-status-tag hidden inline-flex items-center gap-1 px-2 py-0.5 rounded bg-primary text-on-primary font-label-xs text-label-xs font-medium">
+                    Viewing Preview
+                  </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-snug">
+                  Prorated refund automated flow deployed; billing inquiries dropped by 18% in first 96 hours post-rollout.
+                </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-xs text-label-xs text-secondary">
+<span>Generated Mar 2, 2025</span>
+<span>•</span>
+<span>1,310 tickets analyzed</span>
+<span>•</span>
+<span>16m 04s avg reply</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span> PDF
+                    </button>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-label-xs text-label-xs" type="button">
+<span class="material-symbols-outlined text-[14px]">mail</span> Email
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination Footer -->
+<div class="px-space-md py-space-sm flex items-center justify-between bg-surface-container-lowest rounded-xl shadow-sm">
+<span class="font-body-sm text-body-sm text-secondary">Showing <strong class="font-medium text-on-surface">4 of 24</strong> generated reports</span>
+<div class="flex items-center gap-space-xs">
+<button class="p-1 rounded bg-surface-container-low text-secondary opacity-50 cursor-not-allowed" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary font-label-xs text-label-xs font-semibold" type="button">1</button>
+<button class="px-2.5 py-0.5 rounded hover:bg-surface-container-high font-label-xs text-label-xs text-secondary" type="button">2</button>
+<button class="px-2.5 py-0.5 rounded hover:bg-surface-container-high font-label-xs text-label-xs text-secondary" type="button">3</button>
+<button class="p-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Document Sheet Preview Inspector (~42%) -->
+<div class="xl:col-span-5 flex flex-col gap-space-md sticky top-20">
+<!-- Preview Actions Bar -->
+<div class="flex items-center justify-between px-space-md py-2.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-primary text-[20px]">description</span>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">W11 Intelligence Brief</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Send via Email" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Print Report" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Full Screen View" type="button">
+<span class="material-symbols-outlined text-[18px]">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Document Preview Canvas (High-Fidelity Paper Simulation) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-xl shadow-md flex flex-col gap-space-lg relative overflow-hidden">
+<!-- Subtle top color accent strip for printed document elegance -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary to-primary-container"></div>
+<!-- Document Header -->
+<div class="flex items-start justify-between gap-space-md pt-2">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[15px]">insights</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">SupportIQ Neural Executive Report</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Weekly Intelligence Retrospective</h2>
+<p class="font-label-xs text-label-xs text-secondary">
+                March 10 – March 16, 2025 • Published March 16, 23:59 UTC
+              </p>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-mono">CONFIDENTIAL</span>
+<p class="font-label-xs text-label-xs text-secondary mt-1">Prepared for Support Leadership</p>
+</div>
+</div>
+<!-- Cover Executive Summary Callout Box -->
+<div class="p-space-md rounded-xl bg-secondary-container/40 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[16px]">psychology</span>
+<span class="font-label-xs text-label-xs font-semibold text-primary uppercase tracking-wide">Synthesized Executive Takeaway</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+              Week 11 delivered significant operational velocity gains with autonomous AI deflection reaching <strong class="font-semibold text-primary">41.6% (+5.2% WoW)</strong>. Customer satisfaction remained stable at <strong class="font-semibold text-on-surface">4.91 / 5.0</strong> despite a mid-week SCIM provisioning bottleneck that triggered 312 related inquiries.
+            </p>
+</div>
+<!-- Key Metrics Grid (2x2 mini scorecard) -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Tickets Analyzed</span>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">1,428</span>
+<span class="font-label-xs text-label-xs text-emerald-700 font-medium inline-flex items-center">
+<span class="material-symbols-outlined text-[13px]">arrow_upward</span>10.3%
+                </span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Auto-Resolved Rate</span>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight">41.6%</span>
+<span class="font-label-xs text-label-xs text-emerald-700 font-medium inline-flex items-center">
+<span class="material-symbols-outlined text-[13px]">arrow_upward</span>5.2%
+                </span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">Avg Resolution Time</span>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">18m 42s</span>
+<span class="font-label-xs text-label-xs text-emerald-700 font-medium inline-flex items-center">
+<span class="material-symbols-outlined text-[13px]">arrow_downward</span>28.5%
+                </span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-xs text-label-xs text-secondary uppercase tracking-wider">AI Sign-Off Accuracy</span>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">96.2%</span>
+<span class="font-label-xs text-label-xs text-emerald-700 font-medium inline-flex items-center">
+<span class="material-symbols-outlined text-[13px]">arrow_upward</span>1.8%
+                </span>
+</div>
+</div>
+</div>
+<!-- Embedded Visual Charts & Trends -->
+<div class="flex flex-col gap-space-sm pt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Autonomous Deflection Velocity</span>
+<span class="font-label-xs text-label-xs text-secondary">7-Day Trajectory</span>
+</div>
+<!-- Inline Micro Deflection Trend SVG -->
+<div class="p-space-sm rounded-xl bg-surface-container-low/70 flex flex-col gap-1">
+<div class="w-full h-16 relative">
+<svg class="w-full h-full text-primary" fill="none" preserveaspectratio="none" viewbox="0 0 360 64">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="deflectionGrad" x1="0" x2="0" y1="0" y2="64">
+<stop stop-color="currentColor" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="currentColor" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Area Fill -->
+<path d="M0,48 C50,44 70,52 120,38 C170,26 210,34 260,20 C300,10 330,14 360,6 L360,64 L0,64 Z" fill="url(#deflectionGrad)"></path>
+<!-- Line Stroke -->
+<path d="M0,48 C50,44 70,52 120,38 C170,26 210,34 260,20 C300,10 330,14 360,6" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Key data dots -->
+<circle cx="0" cy="48" fill="currentColor" r="3"></circle>
+<circle cx="120" cy="38" fill="currentColor" r="3"></circle>
+<circle cx="260" cy="20" fill="currentColor" r="3"></circle>
+<circle cx="360" cy="6" fill="currentColor" r="3.5"></circle>
+</svg>
+</div>
+<div class="flex justify-between items-center px-1 font-label-xs text-label-xs text-secondary">
+<span>Mon (36.2%)</span>
+<span>Wed (38.9%)</span>
+<span>Fri (40.4%)</span>
+<span class="font-semibold text-primary">Sun (41.6%)</span>
+</div>
+</div>
+<!-- Category Volume Horizontal Breakdown -->
+<div class="flex flex-col gap-1.5 pt-1">
+<div class="flex items-center justify-between font-label-xs text-label-xs text-secondary">
+<span>Inquiry Mix: Auth / SCIM (38%) • Billing (28%) • API (20%) • Other (14%)</span>
+</div>
+<div class="w-full h-2 rounded-full overflow-hidden flex bg-surface-container-high">
+<div class="bg-primary h-full" style="width: 38%" title="Auth &amp; SCIM (38%)"></div>
+<div class="bg-secondary h-full" style="width: 28%" title="Billing (28%)"></div>
+<div class="bg-secondary-fixed-dim h-full" style="width: 20%" title="API Issues (20%)"></div>
+<div class="bg-surface-variant h-full" style="width: 14%" title="Account Settings (14%)"></div>
+</div>
+</div>
+</div>
+<!-- Recommended Measures (AI synthesis for leadership) -->
+<div class="flex flex-col gap-2 pt-1">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">tips_and_updates</span>
+              Actionable AI Recommendations
+            </span>
+<div class="flex flex-col gap-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-xs text-label-xs font-semibold shrink-0 mt-0.5">High Priority</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+                  Update <strong>KB-8841</strong> with Okta SCIM v2 schema mapping to deflect an estimated <span class="font-semibold text-primary">~65 tickets/week</span>.
+                </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-semibold shrink-0 mt-0.5">Operational</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+                  Reallocate 2 Tier-2 specialists to Friday afternoon integration shift to mitigate sentiment latency.
+                </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-xs text-label-xs font-semibold shrink-0 mt-0.5">Self-Serve</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+                  Expand prorated refund automated workflow to European VAT accounts.
+                </p>
+</div>
+</div>
+</div>
+<!-- Document Sheet Footer / Page Pagination -->
+<div class="pt-3 flex items-center justify-between font-label-xs text-label-xs text-secondary">
+<span>SupportIQ Neural Synthesizer v4.2 • Page 1 of 4</span>
+<div class="flex items-center gap-1.5">
+<span class="w-5 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-[10px] shadow-sm">1</span>
+<span class="w-5 h-6 rounded bg-surface-container text-secondary flex items-center justify-center text-[10px] hover:bg-surface-container-high cursor-pointer">2</span>
+<span class="w-5 h-6 rounded bg-surface-container text-secondary flex items-center justify-center text-[10px] hover:bg-surface-container-high cursor-pointer">3</span>
+<span class="w-5 h-6 rounded bg-surface-container text-secondary flex items-center justify-center text-[10px] hover:bg-surface-container-high cursor-pointer">4</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
